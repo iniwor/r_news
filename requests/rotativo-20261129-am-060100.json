@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "titulo": "Académico busca coordinar Morena en Nezahualcóyotl",
+      "seccion": "Política",
+      "imagen": "https://edomex.quadratin.com.mx/www/wp-content/uploads/2026/11/Busca-academico-de-la-UNAM-encabezar-a-Morena-en-Nezahualcoyotl.jpeg",
+      "slug": "01-academico-busca-coordinar-morena-neza"
+    },
+    {
+      "titulo": "Choque de transporte deja 11 lesionados en Atizapán",
+      "seccion": "Movilidad",
+      "imagen": "https://edomex.quadratin.com.mx/www/wp-content/uploads/2026/11/Deja-11-heridos-choque-de-transporte-frente-a-alcaldia-de-Atizapan.jpeg",
+      "slug": "02-choque-transporte-11-lesionados-atizapan"
+    },
+    {
+      "titulo": "INE propone retomar criterios para repartir diputaciones plurinominales",
+      "seccion": "Política",
+      "imagen": "https://editorial.aristeguinoticias.com/wp-content/uploads/2026/11/consejo-general-instituto-nacional-electoral-06112026.jpg",
+      "slug": "03-ine-criterios-diputaciones-plurinominales"
+    }
+  ]
+}
