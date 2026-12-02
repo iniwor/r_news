@@ -1,8 +1,11 @@
 name: Generar portadas WebP y PNG para Buffer
 on:
   push:
+    branches: [main]
     paths:
       - 'requests/*.json'
+  schedule:
+    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
     inputs:
       request_file:
@@ -17,71 +20,102 @@ concurrency:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
-      - name: Descargar repositorio
+      - name: Descargar la versión vigente de main
         uses: actions/checkout@v4
         with:
-          fetch-depth: 2
-      - name: Identificar solicitudes del commit
+          ref: main
+          fetch-depth: 0
+      - name: Detectar solicitudes nuevas y recuperar pendientes recientes
+        id: pending
         env:
           MANUAL_REQUEST: ${{ inputs.request_file }}
+          BEFORE: ${{ github.event.before }}
         run: |
-          if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
-            if [ -z "$MANUAL_REQUEST" ]; then
-              echo "::error::Elige el archivo JSON para ejecutar manualmente."
-              exit 1
+          set -euo pipefail
+          {
+            if [[ "$GITHUB_EVENT_NAME" == "workflow_dispatch" ]]; then
+              [[ "$MANUAL_REQUEST" =~ ^requests/[a-z0-9][a-z0-9_-]{0,79}\.json$ ]] || { echo "::error::Ruta manual inválida" >&2; exit 1; }
+              printf '%s\n' "$MANUAL_REQUEST"
+            elif [[ "$GITHUB_EVENT_NAME" == "push" ]] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+              git diff --name-only --diff-filter=AM "$BEFORE" "$GITHUB_SHA" -- requests/
             fi
-            echo "REQUEST_FILE=$MANUAL_REQUEST" >> "$GITHUB_ENV"
-            echo "Solicitud manual: $MANUAL_REQUEST"
+            # Una cola de concurrencia de Actions puede cancelar una ejecución pendiente.
+            # Recupera solicitudes recientes sin manifiesto, sin reprocesar lotes históricos.
+            while IFS= read -r f; do
+              [[ "$f" =~ ^requests/[a-z0-9][a-z0-9_-]{0,79}\.json$ ]] || continue
+              id="${f#requests/}"; id="${id%.json}"
+              [[ -f "$f" && ! -f "portadas/$id/manifest.json" ]] && printf '%s\n' "$f"
+            done < <(git log --since=24.hours --format= --name-only --diff-filter=AM -- requests/ | sort -u)
+            true
+          } | awk 'NF && !seen[$0]++' > "$RUNNER_TEMP/portadas-pendientes.txt"
+          sed -i '/^$/d' "$RUNNER_TEMP/portadas-pendientes.txt"
+          if [[ -s "$RUNNER_TEMP/portadas-pendientes.txt" ]]; then
+            echo "has_work=true" >> "$GITHUB_OUTPUT"
+            cat "$RUNNER_TEMP/portadas-pendientes.txt"
           else
-            mapfile -t changed < <(git diff-tree --no-commit-id --name-only -r "$GITHUB_SHA" -- requests/)
-            if [ "${#changed[@]}" -eq 0 ]; then
-              echo "::error::No se identificaron solicitudes JSON en el commit."
-              exit 1
-            fi
-            {
-              echo "REQUEST_FILES<<ROTATIVO_FILES_END"
-              printf '%s\n' "${changed[@]}"
-              echo "ROTATIVO_FILES_END"
-            } >> "$GITHUB_ENV"
-            printf 'Solicitudes detectadas: %s\n' "${changed[*]}"
+            echo "has_work=false" >> "$GITHUB_OUTPUT"
+            echo "Sin solicitudes pendientes"
           fi
       - name: Configurar Node.js
+        if: steps.pending.outputs.has_work == 'true'
         uses: actions/setup-node@v4
         with:
           node-version: '22'
       - name: Instalar Playwright y Chromium
+        if: steps.pending.outputs.has_work == 'true'
         run: |
           npm install --no-save playwright sharp
           npx playwright install --with-deps chromium
-      - name: Generar WebP optimizado y PNG de respaldo desde r_news
-        run: node scripts/render-portadas.cjs
-      - name: Guardar WebP, PNG y manifiesto en GitHub
+      - name: Generar y guardar cada solicitud sin sobrescribir cambios concurrentes
+        if: steps.pending.outputs.has_work == 'true'
         run: |
-          git add -A portadas/
-          if git diff --cached --quiet; then
-            echo "No hay portadas nuevas"
-            exit 0
-          fi
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Generar portadas WebP y PNG automáticamente"
-          # Otro commit (por ejemplo una solicitud nueva) puede llegar durante el render.
-          # Reintegra los cambios remotos y reintenta sin sobrescribirlos.
-          for intento in 1 2 3 4 5; do
-            if git push origin "HEAD:$GITHUB_REF_NAME"; then
-              echo "Portadas publicadas correctamente (intento $intento)."
-              exit 0
+          failed=0
+          while IFS= read -r f; do
+            [[ "$f" =~ ^requests/[a-z0-9][a-z0-9_-]{0,79}\.json$ ]] || continue
+            id="${f#requests/}"; id="${id%.json}"
+            saved=0
+            for intento in 1 2 3 4 5; do
+              # Siempre parte del remoto actual; no hace rebase de binarios ni force push.
+              # Solo se descartan cambios locales de este runner efímero.
+              git fetch origin main
+              git reset --hard origin/main
+              if [[ ! -f "$f" ]]; then
+                echo "Solicitud retirada: $f"
+                saved=1
+                break
+              fi
+              if ! REQUEST_FILE="$f" node scripts/render-portadas.cjs; then
+                echo "::warning::Falló el render de $f (intento $intento)"
+                sleep $((intento * 3))
+                continue
+              fi
+              if [[ ! -f "portadas/$id/manifest.json" ]]; then
+                echo "::warning::Falta manifiesto de $f"
+                sleep $((intento * 3))
+                continue
+              fi
+              git add -A -- "portadas/$id/"
+              if git diff --cached --quiet; then
+                echo "Resultado ya guardado: $id"
+                saved=1
+                break
+              fi
+              git commit -m "Generar portadas de $id"
+              if git push origin HEAD:main; then
+                saved=1
+                break
+              fi
+              echo "::warning::Cambio concurrente en main; se reevalúa $id sobre el remoto vigente"
+              sleep $((intento * 3))
+            done
+            if [[ "$saved" != 1 ]]; then
+              echo "::error::No se pudo guardar $id; seguirá pendiente para recuperación automática"
+              failed=1
             fi
-            echo "Conflicto al publicar; sincronizando rama (intento $intento/5)..."
-            git fetch origin "$GITHUB_REF_NAME"
-            if ! git rebase "origin/$GITHUB_REF_NAME"; then
-              git rebase --abort || true
-              echo "::error::No se pudo reintegrar un cambio concurrente; intervención necesaria."
-              exit 1
-            fi
-            sleep $((intento * 2))
-          done
-          echo "::error::No fue posible publicar las portadas tras cinco intentos."
-          exit 1
+          done < "$RUNNER_TEMP/portadas-pendientes.txt"
+          exit "$failed"

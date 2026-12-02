@@ -1,6 +1,7 @@
 'use strict';
 // Exportación automatizada del canvas ORIGINAL de r_news: no recrear su diseño.
 const fs = require('node:fs/promises');
+const { createHash } = require('node:crypto');
 const path = require('node:path');
 const { chromium } = require('playwright');
 const sharp = require('sharp');
@@ -53,6 +54,8 @@ async function render(page, item, filepath) {
   ].join('\n')});
   const canvas=page.locator('#cards .card canvas').first();
   await canvas.waitFor({state:'visible',timeout:10000});
+  const intrinsic = await canvas.evaluate(el => ({width:el.width,height:el.height}));
+  if (intrinsic.width !== 1080 || intrinsic.height !== 1350) throw new Error('Canvas original inválido: '+intrinsic.width+'x'+intrinsic.height);
   if (await page.locator('#toast').isVisible()) throw new Error('Aviso flotante visible: se cancela la captura.');
   await canvas.screenshot({path:filepath,animations:'disabled',timeout:45000});
   const png=await fs.readFile(filepath);
@@ -162,12 +165,14 @@ async function main() {
       const manifestPath = path.join(dir, 'manifest.json');
       await fs.mkdir(dir, {recursive:true});
       let data;
+      const requestBytes = await fs.readFile(path.join(REQUESTS, filename));
+      const requestHash = createHash('sha256').update(requestBytes).digest('hex');
       try {
-        data = JSON.parse(await fs.readFile(path.join(REQUESTS, filename), 'utf8'));
+        data = JSON.parse(requestBytes.toString('utf8'));
         validate(filename, data);
       } catch (err) {
         const diagnostic = {
-          ok:false, solicitud:id, plantilla:GENERATOR, ref:REF, total:0,
+          ok:false, solicitud:id, request_sha256:requestHash, plantilla:GENERATOR, ref:REF, total:0,
           solicitadas:0, parcial:false, generado:new Date().toISOString(),
           portadas:[], errores:[{slug:null, error:'Solicitud inválida: ' + String(err.message || err)}]
         };
@@ -176,18 +181,40 @@ async function main() {
         continue;
       }
 
-      // Los manifiestos completos se conservan. Los incompletos pueden recuperarse
-      // si el editor modifica la misma solicitud con nuevas URLs alternativas.
+      // La misma solicitud es idempotente, incluso si su resultado fue parcial.
+      // Una solicitud corregida tiene otra huella; no reutilizar sus archivos antiguos.
       try {
         const existing = JSON.parse(await fs.readFile(manifestPath, 'utf8'));
-        const expected = new Set(data.items.map(item => item.slug));
-        if (existing.ok === true && existing.total === data.items.length &&
-            Array.isArray(existing.portadas) &&
-            existing.portadas.every(item => expected.has(item.slug)) &&
-            (await Promise.all(existing.portadas.map(item =>
-              fs.access(path.join(ROOT, item.archivo)).then(() => true).catch(() => false)
-            ))).every(Boolean)) {
-          console.log('Solicitud ya completada: ' + id);
+        const expected = new Map(data.items.map(item => [item.slug,item]));
+        const entries = existing.portadas;
+        const errors = existing.errores;
+        const sameRequest = existing.request_sha256 === requestHash;
+        const legacyComplete = !existing.request_sha256 && existing.ok === true &&
+          existing.total === data.items.length;
+        const validEntries = Array.isArray(entries) && entries.length === existing.total &&
+          new Set(entries.map(item => item.slug)).size === entries.length &&
+          entries.every(item => {
+            const original = expected.get(item.slug);
+            return original && item.titulo === original.titulo && item.seccion === original.seccion &&
+              item.width === 1080 && item.height === 1350 && item.formato === 'webp' &&
+              [original.imagen, ...(original.imagenes_alternativas || [])].includes(item.imagen_utilizada) &&
+              item.archivo === 'portadas/'+id+'/'+item.slug+'.webp' &&
+              item.archivo_png === 'portadas/'+id+'/'+item.slug+'.png';
+          });
+        const accounted = Array.isArray(errors) && existing.solicitadas === data.items.length &&
+          entries?.length + errors.length === data.items.length &&
+          new Set([...(entries || []), ...errors].map(item => item.slug)).size === data.items.length &&
+          errors.every(item => expected.has(item.slug));
+        if ((sameRequest || legacyComplete) && existing.solicitud === id && validEntries && accounted &&
+            existing.ok === (entries.length > 0) &&
+            (await Promise.all(entries.map(async item => {
+              try {
+                const w = await fs.stat(path.join(ROOT,item.archivo));
+                const p = await fs.stat(path.join(ROOT,item.archivo_png));
+                return w.size > 0 && w.size === item.bytes && p.size > 0 && p.size === item.bytes_png;
+              } catch (_) { return false; }
+            }))).every(Boolean)) {
+          console.log('Solicitud ya resuelta: ' + id);
           continue;
         }
       } catch (_) {}
@@ -229,7 +256,7 @@ async function main() {
       // solicitadas funcionaron. total/solicitadas/parcial/errores permiten
       // al consumidor decidir si admite publicaciones parciales.
       const manifest = {
-        ok:portadas.length > 0, solicitud:id, plantilla:GENERATOR, ref:REF,
+        ok:portadas.length > 0, solicitud:id, request_sha256:requestHash, plantilla:GENERATOR, ref:REF,
         total:portadas.length, solicitadas:data.items.length,
         parcial:errores.length > 0, generado:new Date().toISOString(),
         portadas, errores
