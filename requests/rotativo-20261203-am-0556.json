@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "titulo": "Ecatepec reúne 800 kilos de tapitas para apoyar cirugía infantil",
+      "seccion": "Sociedad",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/ecatepec-donacion-tapitas-derek-operacion-corazon_20261202_193305_0000.jpg",
+      "slug": "01-ecatepec-reune-tapitas-cirugia-infantil"
+    },
+    {
+      "titulo": "Detienen a cuatro presuntos extorsionadores en Nezahualcóyotl",
+      "seccion": "Seguridad",
+      "imagen": "https://edomex.quadratin.com.mx/www/wp-content/uploads/2026/12/Caen-4-presuntos-extorsionadores-en-Nezahualcoyotl.jpg",
+      "slug": "02-detienen-presuntos-extorsionadores-nezahualcoyotl"
+    },
+    {
+      "titulo": "Plantón opositor en el INE continúa sin acuerdo",
+      "seccion": "Política",
+      "imagen": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/pwpM7c22-_X5DtFXORZXgkQ9hzc=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/H5QPIDDVPRCOFJJKN3QPRLQIQ4.jpg",
+      "slug": "03-planton-opositor-ine-sin-acuerdo"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-03",
+    "corte": "AM",
+    "noticias": [
+      {
+        "slug": "01-ecatepec-reune-tapitas-cirugia-infantil",
+        "copy": "Ecatepec reúne 800 kilos de tapitas para apoyar cirugía infantil\n\nVecinos y policías municipales de Ecatepec reunieron más de 800 kilos de tapitas de plástico para apoyar la cirugía cardiaca de un niño de tres años. La colecta se realizó en los 27 sectores del municipio y la familia solicitó continuar con las donaciones para reunir recursos.\n\n#Ecatepec",
+        "fuente": "https://seunonoticias.mx/2026/12/02/ecatepec-reune-800-kilos-de-tapitas-derek-nino-que-necesita-cirugia-de-corazon/",
+        "tipo": "ámbito municipal"
+      },
+      {
+        "slug": "02-detienen-presuntos-extorsionadores-nezahualcoyotl",
+        "copy": "Detienen a cuatro presuntos extorsionadores en Nezahualcóyotl\n\nPolicías municipales detuvieron a cuatro personas presuntamente relacionadas con dos casos de extorsión en las colonias Ampliación Las Águilas y Vicente Villada. En uno de los casos se denunció una exigencia de 43 mil pesos y pagos periódicos; en el otro, una mujer reportó un préstamo que aseguró no haber solicitado. Las personas fueron presentadas ante el Ministerio Público, que determinará su situación jurídica.\n\n#Nezahualcoyotl",
+        "fuente": "https://edomex.quadratin.com.mx/caen-4-presuntos-extorsionadores-en-nezahualcoyotl/",
+        "tipo": "ámbito municipal"
+      },
+      {
+        "slug": "03-planton-opositor-ine-sin-acuerdo",
+        "copy": "Plantón opositor en el INE continúa sin acuerdo\n\nLa oposición mantuvo el plantón en la sede del Instituto Nacional Electoral después de una reunión sin acuerdo sobre sus exigencias relacionadas con la sobrerrepresentación. Los partidos condicionaron su regreso a una sesión en la que se atiendan sus planteamientos.\n\n#Mexico",
+        "fuente": "https://www.elfinanciero.com.mx/nacional/2026/12/02/planton-en-el-ine-se-mantiene-oposicion-condiciona-regreso-por-sesion-donde-atiendan-sus-exigencias/",
+        "tipo": "ámbito nacional"
+      }
+    ]
+  }
+}
