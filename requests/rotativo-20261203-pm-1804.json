@@ -1,0 +1,36 @@
+{
+  "items": [
+    {
+      "titulo": "Morena y PVEM fijan postura tras detenciones de alcaldes",
+      "seccion": "Política",
+      "imagen": "https://mexiquense.app/uploads/20_2eb55ccb29e58510/Gemini_Generated_Image_9y15c39y15c39y15.jpg",
+      "slug": "01-morena-pvem-postura-detenciones-alcaldes"
+    },
+    {
+      "titulo": "Toluca construye obras hidráulicas contra inundaciones",
+      "seccion": "Municipal",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/obras-hidraulicas-toluca-prevenir-inundaciones_20261203_142711_0000.jpg",
+      "slug": "02-toluca-obras-hidraulicas-inundaciones"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-03",
+    "corte": "PM",
+    "noticias": [
+      {
+        "slug": "01-morena-pvem-postura-detenciones-alcaldes",
+        "copy": "Morena y PVEM fijan postura tras detenciones de alcaldes\n\nMorena informó que solicitó iniciar un proceso de expulsión contra la alcaldesa de Valle de Bravo, identificada como Michelle “N”, luego de su detención por el presunto delito de extorsión. También fue reportada la captura de Jesús “N”, presidente municipal de Texcaltitlán.\n\nEl Partido Verde Ecologista de México, al que pertenecen dos de los alcaldes detenidos, expresó confianza en las fiscalías estatal y federal y en las instituciones encargadas de los procesos. La Secretaría de Seguridad y Protección Ciudadana señaló que la presidenta Claudia Sheinbaum instruyó investigar las denuncias contra autoridades sin importar cargo o filiación.\n\n#Toluca",
+        "fuente": "https://mexiquensedigital.com/noticias/morena-y-pvem-fijan-postura-tras-detencion-de-alcaldes-en-el-edomex/20_20261203185431_22615",
+        "tipo": "ámbito municipal"
+      },
+      {
+        "slug": "02-toluca-obras-hidraulicas-inundaciones",
+        "copy": "Toluca construye obras hidráulicas contra inundaciones\n\nEl gobierno municipal de Toluca informó que construye pozos de infiltración y colectores pluviales para reducir encharcamientos, prevenir inundaciones y favorecer la recarga de mantos acuíferos. Las obras forman parte de las acciones reportadas por el Ayuntamiento para mejorar el manejo del agua de lluvia.\n\nLa administración municipal también reportó la reparación de 3,609 fugas en la red de agua potable, con el objetivo de reducir el desperdicio y mejorar el funcionamiento de la infraestructura. El Ayuntamiento no precisó la inversión, las ubicaciones ni las fechas de conclusión de los trabajos.\n\n#Toluca",
+        "fuente": "https://seunonoticias.mx/2026/12/03/toluca-impulsa-obras-hidraulicas-para-prevenir-inundaciones-y-aprovechar-el-agua-de-lluvia/",
+        "tipo": "ámbito municipal"
+      }
+    ]
+  }
+}
