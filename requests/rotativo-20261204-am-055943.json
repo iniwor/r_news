@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "titulo": "Roberto Félix López renuncia a la Secretaría Ejecutiva del INE",
+      "seccion": "Política",
+      "imagen": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/skt2KG_O_22ohNWui6xvKm0KvF0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/SISOCRZW2BAQFJYSLLQXSX35DM.jpeg",
+      "slug": "01-roberto-felix-renuncia-ine"
+    },
+    {
+      "titulo": "Tren México-Toluca prevé demoras por mantenimiento hasta el 7 de diciembre",
+      "seccion": "Movilidad",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/tren-interurbano-mexico-toluca-mantenimiento-diciembre-2026_20261203_212702_0000.jpg",
+      "slug": "02-tren-mexico-toluca-demoras"
+    },
+    {
+      "titulo": "Volcadura de transporte escolar deja 11 alumnos lesionados en Tlalnepantla",
+      "seccion": "Movilidad",
+      "imagen": "https://edomex.quadratin.com.mx/www/wp-content/uploads/2026/12/Moviliza-volcadura-a-PC-de-Tlalnepantla-reportan-11-alumnos-lesionados6.jpeg",
+      "slug": "03-volcadura-transporte-tlalnepantla"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-04",
+    "corte": "AM",
+    "noticias": [
+      {
+        "slug": "01-roberto-felix-renuncia-ine",
+        "copy": "Roberto Félix López renuncia a la Secretaría Ejecutiva del INE\n\nRoberto Félix López presentó su renuncia a la Secretaría Ejecutiva del Instituto Nacional Electoral, cargo administrativo central del organismo. La salida ocurrió durante la sesión del Consejo General del 3 de diciembre, mientras las consejerías perfilaban a Juan Gabriel García Ruiz como sustituto.\n\nFélix López había ocupado distintos puestos dentro del INE y previamente fue secretario ejecutivo del órgano electoral de Sonora. La sustitución debe ser aprobada por el Consejo General.\n\n#Mexico",
+        "fuente": "https://www.elfinanciero.com.mx/nacional/2026/12/03/quien-es-roberto-felix-lopez-cercano-a-taddei-que-renuncio-al-ine/",
+        "tipo": "ámbito nacional"
+      },
+      {
+        "slug": "02-tren-mexico-toluca-demoras",
+        "copy": "Tren México-Toluca prevé demoras por mantenimiento hasta el 7 de diciembre\n\nEl Tren Interurbano México-Toluca informó que realiza trabajos de mantenimiento en la infraestructura ferroviaria desde el 3 de diciembre y hasta el lunes 7. Las labores podrían aumentar los tiempos de recorrido, aunque no se han precisado tramos intervenidos ni cambios de horarios o frecuencias.\n\nLas autoridades recomendaron a las personas usuarias salir con anticipación, consultar los canales oficiales y considerar alternativas de movilidad. También pidieron prever tiempo adicional para llegar a centros de trabajo, escuelas y otros destinos.\n\n#Toluca",
+        "fuente": "https://seunonoticias.mx/2026/12/03/tren-interurbano-mexico-toluca-advierte-sobre-posibles-demoras-en-sus-recorridos/",
+        "tipo": "ámbito municipal"
+      },
+      {
+        "slug": "03-volcadura-transporte-tlalnepantla",
+        "copy": "Volcadura de transporte escolar deja 11 alumnos lesionados en Tlalnepantla\n\nUna unidad de transporte escolar volcó el 3 de diciembre en la colonia Doctor Jorge Jiménez Cantú, en Tlalnepantla de Baz. La Coordinación Municipal de Protección Civil atendió la emergencia y auxilió a 11 alumnos lesionados.\n\nLos paramédicos valoraron a los estudiantes en el lugar y, de acuerdo con el reporte de la dependencia, ninguno requirió traslado hospitalario. Las causas del percance aún no estaban confirmadas.\n\n#Tlalnepantla",
+        "fuente": "https://edomex.quadratin.com.mx/moviliza-volcadura-a-pc-de-tlalnepantla-reportan-11-alumnos-lesionados/",
+        "tipo": "ámbito municipal"
+      }
+    ]
+  }
+}
