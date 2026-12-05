@@ -1,0 +1,36 @@
+{
+  "items": [
+    {
+      "titulo": "Policía Cibernética evita extorsiones por 12.4 millones en Edomex",
+      "seccion": "Seguridad",
+      "imagen": "https://mexiquense.app/uploads/20_622dca7f716c13d9/WhatsApp_Image_2026-12-04_at_1.01.20_PM.jpeg",
+      "slug": "01-policia-cibernetica-extorsiones-edomex"
+    },
+    {
+      "titulo": "Caravana navideña tendrá cierres viales en Toluca este sábado",
+      "seccion": "Movilidad",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/caravana-coca-cola-2026-toluca-cierres-viales_20261203_102012_0000.jpg",
+      "slug": "02-caravana-navidad-cierres-viales-toluca"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-04",
+    "corte": "PM",
+    "noticias": [
+      {
+        "slug": "01-policia-cibernetica-extorsiones-edomex",
+        "copy": "Policía Cibernética evita extorsiones por 12.4 millones en Edomex\n\nLa Policía Cibernética del Estado de México evitó el pago de 12 millones 455 mil 136 pesos exigidos en intentos de extorsión, de acuerdo con el balance presentado el 4 de diciembre en la Mesa de Paz estatal.\n\nEntre el 19 de noviembre y el 2 de diciembre, las autoridades atendieron mil 65 denuncias, incluidos siete casos de cobro de derecho de piso y dos de extorsión directa. La autoridad estatal llamó a denunciar de forma anónima al 089.\n\n#Toluca",
+        "fuente": "https://mexiquensedigital.com/noticias/policia-cibernetica-frena-intentos-de-extorsion-por-124-mdp-en-edomex/20_20261204191559_26993",
+        "tipo": "ámbito municipal"
+      },
+      {
+        "slug": "02-caravana-navidad-cierres-viales-toluca",
+        "copy": "Caravana navideña tendrá cierres viales en Toluca este sábado\n\nLa Caravana Coca-Cola Zero 2026 recorrerá Toluca este sábado 5 de diciembre a partir de las 19:00 horas. El Ayuntamiento informó que desplegará un operativo de seguridad y vialidad con cierres parciales y totales en distintas calles durante el recorrido.\n\nLa población deberá prever sus traslados y consultar los canales oficiales para conocer las zonas afectadas y las rutas alternas. La medida busca ordenar la circulación mientras se desarrolla el evento.\n\n#Toluca",
+        "fuente": "https://seunonoticias.mx/2026/12/04/caravana-coca-cola-en-toluca-2026-conoce-los-horarios-recorrido-y-cierres-viales/",
+        "tipo": "ámbito municipal"
+      }
+    ]
+  }
+}
