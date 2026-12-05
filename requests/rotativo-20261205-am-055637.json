@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "titulo": "Naucalpan alerta por nueva modalidad de robo de vehículos",
+      "seccion": "Seguridad",
+      "imagen": "https://mexiquense.app/uploads/15_20261205013520_32962/autos_edomex.jpeg",
+      "slug": "01-naucalpan-alerta-robo-vehiculos"
+    },
+    {
+      "titulo": "Toluca anuncia mejoras salariales para policías en 2027",
+      "seccion": "Municipal",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/policias-toluca-aumento-salarial-2027_20261204_205724_0000.jpg",
+      "slug": "02-toluca-mejoras-salariales-policias-2027"
+    },
+    {
+      "titulo": "Presidente de Tim Hortons México enfrenta acusación por presunto fraude",
+      "seccion": "Justicia",
+      "imagen": "https://editorial.aristeguinoticias.com/wp-content/uploads/2026/12/cae-expresidente-tim-hortons-mexico-gutierrez-chapa-fruade-04122026.jpg",
+      "slug": "03-presidente-tim-hortons-presunto-fraude"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-05",
+    "corte": "AM",
+    "noticias": [
+      {
+        "slug": "01-naucalpan-alerta-robo-vehiculos",
+        "copy": "Naucalpan alerta por nueva modalidad de robo de vehículos\n\nLa Guardia Municipal de Naucalpan alertó a automovilistas por una nueva modalidad de robo de vehículos a distancia. La alerta fue dirigida a las y los conductores para que extremen precauciones ante este esquema.\n\n#Naucalpan",
+        "fuente": "https://mexiquensedigital.com/noticias/alerta-guardia-municipal-de-naucalpan-por-nueva-modalidad-de-robo-de-vehiculos-a-distancia/15_20261205013520_32962",
+        "tipo": "ámbito municipal"
+      },
+      {
+        "slug": "02-toluca-mejoras-salariales-policias-2027",
+        "copy": "Toluca anuncia mejoras salariales para policías en 2027\n\nEl presidente municipal de Toluca, Ricardo Moreno Bastida, anunció mejoras salariales para policías durante 2027, junto con el fortalecimiento del equipamiento, la capacitación y el acompañamiento psicológico.\n\nEl anuncio se realizó en la Academia de Policía, durante la celebración del Día del Policía Mexiquense.\n\n#Toluca",
+        "fuente": "https://seunonoticias.mx/2026/12/04/ricardo-moreno-anuncia-aumento-salarial-para-policias-de-toluca/",
+        "tipo": "ámbito municipal"
+      },
+      {
+        "slug": "03-presidente-tim-hortons-presunto-fraude",
+        "copy": "Presidente de Tim Hortons México enfrenta acusación por presunto fraude\n\nJuan José Gutiérrez Chapa, identificado como presidente de Tim Hortons México, enfrenta una acusación por presunto fraude superior a 500 millones de pesos contra socios de la Unión de Crédito Concreces.\n\nEl caso permanece bajo investigación y la acusación conserva el carácter de presunta mientras las autoridades determinan responsabilidades.\n\n#Mexico",
+        "fuente": "https://aristeguinoticias.com/0412/mexico/cae-presidente-de-tim-hortons-mexico-por-presunto-fraude-millonario/",
+        "tipo": "ámbito nacional"
+      }
+    ]
+  }
+}
