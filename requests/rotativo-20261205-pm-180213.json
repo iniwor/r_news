@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "titulo": "Trabajadores del IMSS bloquean Paseo Tollocan en Toluca",
+      "seccion": "Movilidad",
+      "imagen": "https://i0.wp.com/adnoticias.mx/wp-content/uploads/2026/12/imss_Toluca_AD.jpg?fit=1200%2C675&ssl=1",
+      "slug": "01-trabajadores-imss-bloquean-paseo-tollocan"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-05",
+    "corte": "PM",
+    "noticias": [
+      {
+        "slug": "01-trabajadores-imss-bloquean-paseo-tollocan",
+        "copy": "Trabajadores del IMSS bloquean Paseo Tollocan en Toluca\n\nTrabajadores del IMSS reactivaron este sábado una protesta en Toluca y bloquearon Paseo Tollocan para exigir contratación de personal, abasto de medicamentos e insumos, así como la destitución de su dirigente sindical.\n\nLos inconformes marcharon hasta el Palacio de Gobierno alrededor de las 14:20 horas. La movilización complicó el tránsito y obligó a buscar rutas alternas.\n\n#Toluca",
+        "fuente": "https://adnoticias.mx/reactivan-trabajadores-imss-protestas-toluca/",
+        "tipo": "ámbito municipal"
+      }
+    ]
+  }
+}
