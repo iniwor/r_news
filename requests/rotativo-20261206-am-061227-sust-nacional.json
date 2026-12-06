@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "titulo": "Maru Campos anuncia reunión con gabinete de seguridad",
+      "seccion": "Política",
+      "imagen": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/hpJ5tmDezQsLUAyhYE9bwNvkDAE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/PNCLDK3CFBCEPMWVSWFNRD6SOY.jpg",
+      "slug": "03-maru-campos-reunion-gabinete-seguridad"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-06",
+    "corte": "AM",
+    "noticias": [
+      {
+        "slug": "03-maru-campos-reunion-gabinete-seguridad",
+        "copy": "La gobernadora de Chihuahua, Maru Campos, anunció una reunión con el gabinete de seguridad tras una discusión con la presidenta Claudia Sheinbaum. Ambas funcionarias reconocieron que elevaron la voz durante un encuentro previo.\n\n#Mexico",
+        "fuente": "https://www.elfinanciero.com.mx/estados/2026/12/05/tras-acalorada-discusion-con-sheinbaum-maru-campos-anuncia-reunion-con-gabinete-de-seguridad/",
+        "tipo": "ámbito nacional"
+      }
+    ]
+  }
+}
