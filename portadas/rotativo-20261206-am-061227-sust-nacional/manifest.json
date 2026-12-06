@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "solicitud": "rotativo-20261206-am-061227-sust-nacional",
+  "request_sha256": "f2351be0190bd8b2f6eb11d66e8c739f82de72fd3f6fcf1c622d7264e43e2232",
+  "plantilla": "https://iniwor.github.io/r_news/",
+  "ref": "main",
+  "total": 1,
+  "solicitadas": 1,
+  "parcial": false,
+  "generado": "2026-12-06T12:09:28.220Z",
+  "portadas": [
+    {
+      "titulo": "Maru Campos anuncia reunión con gabinete de seguridad",
+      "seccion": "Política",
+      "slug": "03-maru-campos-reunion-gabinete-seguridad",
+      "archivo": "portadas/rotativo-20261206-am-061227-sust-nacional/03-maru-campos-reunion-gabinete-seguridad.webp",
+      "archivo_png": "portadas/rotativo-20261206-am-061227-sust-nacional/03-maru-campos-reunion-gabinete-seguridad.png",
+      "imagen_utilizada": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/hpJ5tmDezQsLUAyhYE9bwNvkDAE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/PNCLDK3CFBCEPMWVSWFNRD6SOY.jpg",
+      "alternativa_usada": false,
+      "intentos_imagen": 1,
+      "url_directa": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261206-am-061227-sust-nacional/03-maru-campos-reunion-gabinete-seguridad.webp",
+      "url_webp": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261206-am-061227-sust-nacional/03-maru-campos-reunion-gabinete-seguridad.webp",
+      "url_png": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261206-am-061227-sust-nacional/03-maru-campos-reunion-gabinete-seguridad.png",
+      "url_pages": "https://iniwor.github.io/r_news/portadas/rotativo-20261206-am-061227-sust-nacional/03-maru-campos-reunion-gabinete-seguridad.webp",
+      "width": 1080,
+      "height": 1350,
+      "formato": "webp",
+      "calidad": 90,
+      "bytes": 91480,
+      "bytes_png": 495986,
+      "ahorro_pct": 82,
+      "objetivo_700kb": true
+    }
+  ],
+  "errores": []
+}
