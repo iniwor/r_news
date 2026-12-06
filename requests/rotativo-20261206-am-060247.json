@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "titulo": "Pepe Couttolenc pide prudencia ante alcaldes detenidos en Edomex",
+      "seccion": "Política",
+      "imagen": "https://i0.wp.com/mvrnoticias.com.mx/wp-content/uploads/2026/12/img_6538.jpg?fit=1160%2C700&ssl=1",
+      "slug": "01-couttolenc-prudencia-alcaldes-detenidos"
+    },
+    {
+      "titulo": "Guardia Municipal de Naucalpan alerta por robo de vehículos a distancia",
+      "seccion": "Seguridad",
+      "imagen": "https://mexiquense.app/uploads/15_20261205013520_32962/autos_edomex.jpeg",
+      "slug": "02-alerta-robo-vehiculos-distancia-naucalpan"
+    },
+    {
+      "titulo": "Encienden veladoras por alcaldesa de Valle de Bravo detenida",
+      "seccion": "Justicia",
+      "imagen": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/UaNJYJkp9oKbzrWJiIhFmwGdaDQ=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/K3OPYRNAFNE77H7SW3P6LGQ544.png",
+      "slug": "03-veladoras-alcaldesa-valle-de-bravo"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-06",
+    "corte": "AM",
+    "noticias": [
+      {
+        "slug": "01-couttolenc-prudencia-alcaldes-detenidos",
+        "copy": "Pepe Couttolenc pidió prudencia al referirse a la detención de alcaldes del Estado de México. El dirigente estatal del Partido Verde evitó adelantar la postura del partido mientras se conocen más elementos del caso.\n\n#Toluca",
+        "fuente": "https://mvrnoticias.com.mx/2026/12/05/pepe-couttolenc-evita-adelantar-postura-sobre-alcaldes-detenidos-en-edomex/?utm_source=rss&utm_medium=rss&utm_campaign=pepe-couttolenc-evita-adelantar-postura-sobre-alcaldes-detenidos-en-edomex",
+        "tipo": "ámbito municipal"
+      },
+      {
+        "slug": "02-alerta-robo-vehiculos-distancia-naucalpan",
+        "copy": "La Guardia Municipal de Naucalpan emitió una alerta preventiva dirigida a automovilistas por la detección de una nueva modalidad de robo de vehículos a distancia. La advertencia fue difundida durante la madrugada del 6 de diciembre.\n\n#Naucalpan",
+        "fuente": "https://mexiquensedigital.com/noticias/alerta-guardia-municipal-de-naucalpan-por-nueva-modalidad-de-robo-de-vehiculos-a-distancia/15_20261205013520_32962",
+        "tipo": "ámbito municipal"
+      },
+      {
+        "slug": "03-veladoras-alcaldesa-valle-de-bravo",
+        "copy": "En Valle de Bravo se encendieron veladoras en apoyo a la alcaldesa Michelle Núñez, quien fue detenida. La información señala que una auditoría identificó a seis presuntos responsables por un desvío de recursos. Las responsabilidades deberán determinarse conforme al proceso legal.\n\n#Mexico",
+        "fuente": "https://www.elfinanciero.com.mx/estados/2026/12/05/va-por-ti-encienden-veladoras-en-apoyo-a-michelle-nunez-alcaldesa-de-valle-de-bravo-detenida/",
+        "tipo": "ámbito nacional"
+      }
+    ]
+  }
+}
