@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "solicitud": "rotativo-20261205-pm-180213",
+  "request_sha256": "601008f9e61bf8fc25806cddce9f2807ef5f336a26338d7d0cc384360edadbf8",
+  "plantilla": "https://iniwor.github.io/r_news/",
+  "ref": "main",
+  "total": 1,
+  "solicitadas": 1,
+  "parcial": false,
+  "generado": "2026-12-06T00:05:01.870Z",
+  "portadas": [
+    {
+      "titulo": "Trabajadores del IMSS bloquean Paseo Tollocan en Toluca",
+      "seccion": "Movilidad",
+      "slug": "01-trabajadores-imss-bloquean-paseo-tollocan",
+      "archivo": "portadas/rotativo-20261205-pm-180213/01-trabajadores-imss-bloquean-paseo-tollocan.webp",
+      "archivo_png": "portadas/rotativo-20261205-pm-180213/01-trabajadores-imss-bloquean-paseo-tollocan.png",
+      "imagen_utilizada": "https://i0.wp.com/adnoticias.mx/wp-content/uploads/2026/12/imss_Toluca_AD.jpg?fit=1200%2C675&ssl=1",
+      "alternativa_usada": false,
+      "intentos_imagen": 1,
+      "url_directa": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261205-pm-180213/01-trabajadores-imss-bloquean-paseo-tollocan.webp",
+      "url_webp": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261205-pm-180213/01-trabajadores-imss-bloquean-paseo-tollocan.webp",
+      "url_png": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261205-pm-180213/01-trabajadores-imss-bloquean-paseo-tollocan.png",
+      "url_pages": "https://iniwor.github.io/r_news/portadas/rotativo-20261205-pm-180213/01-trabajadores-imss-bloquean-paseo-tollocan.webp",
+      "width": 1080,
+      "height": 1350,
+      "formato": "webp",
+      "calidad": 90,
+      "bytes": 187210,
+      "bytes_png": 892114,
+      "ahorro_pct": 79,
+      "objetivo_700kb": true
+    }
+  ],
+  "errores": []
+}
