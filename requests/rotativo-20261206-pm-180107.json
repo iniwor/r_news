@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "titulo": "Retiran 22 cámaras ilegales en Ecatepec; suman 559",
+      "seccion": "Seguridad",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/retiran-camaras-parasitas-los-heroes-ecatepec_20261206_143117_0000.jpg",
+      "slug": "01-retiran-camaras-ilegales-ecatepec"
+    },
+    {
+      "titulo": "Marcha opositora reúne a 150 personas en Toluca",
+      "seccion": "Política",
+      "imagen": "https://i0.wp.com/adnoticias.mx/wp-content/uploads/2026/12/marcha.jpg-1.jpeg?fit=1200%2C675&ssl=1",
+      "slug": "02-marcha-opositora-150-personas-toluca"
+    },
+    {
+      "titulo": "Toluca se prepara para el Derbi de las Américas ante Palmeiras",
+      "seccion": "Deportes",
+      "imagen": "https://i0.wp.com/adnoticias.mx/wp-content/uploads/2026/12/toluca-fc-intercontinental-qatar.jpg?fit=1200%2C675&ssl=1",
+      "slug": "03-toluca-derbi-americas-palmeiras"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-06",
+    "corte": "PM",
+    "noticias": [
+      {
+        "slug": "01-retiran-camaras-ilegales-ecatepec",
+        "copy": "La Policía de Ecatepec retiró 22 cámaras parásitas instaladas de manera ilegal en el fraccionamiento Los Héroes Ecatepec. El operativo se realizó en coordinación con la Fuerza de Tarea Marina y autoridades estatales. Con esta intervención, el municipio reportó 559 dispositivos neutralizados.\n\n#Ecatepec",
+        "fuente": "https://seunonoticias.mx/2026/12/06/retiran-22-camaras-parasitas-en-los-heroes-ecatepec-suman-559-en-el-municipio/",
+        "tipo": "ámbito municipal"
+      },
+      {
+        "slug": "02-marcha-opositora-150-personas-toluca",
+        "copy": "Una movilización opositora reunió a 150 personas en el centro de Toluca. Convocada por México Unido Edomex y respaldada por una red nacional de organizaciones, la marcha exigió autonomía del INE y rechazó los criterios de asignación de diputaciones plurinominales para 2027.\n\n#Toluca",
+        "fuente": "https://adnoticias.mx/marcha-opositora-en-toluca-ine/",
+        "tipo": "ámbito municipal"
+      },
+      {
+        "slug": "03-toluca-derbi-americas-palmeiras",
+        "copy": "Tras quedar eliminado del Apertura 2026, el Toluca enfrenta el reto de recuperarse en lo anímico y físico. El equipo se prepara para el Derbi de las Américas contra Palmeiras, programado para el próximo miércoles.\n\n#Toluca",
+        "fuente": "https://adnoticias.mx/toluca-fc-en-qatar/",
+        "tipo": "ámbito municipal"
+      }
+    ]
+  }
+}
