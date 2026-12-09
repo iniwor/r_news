@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "titulo": "Delfina Gómez llama a aplicar leyes contra el maltrato animal",
+      "seccion": "Política",
+      "imagen": "https://i0.wp.com/mvrnoticias.com.mx/wp-content/uploads/2026/12/img_6607.jpg?fit=800%2C534&ssl=1",
+      "slug": "01-delfina-leyes-maltrato-animal"
+    },
+    {
+      "titulo": "Alcaldesa de Ecatepec niega proteger a funcionarios señalados",
+      "seccion": "Política",
+      "imagen": "https://edomex.quadratin.com.mx/www/wp-content/uploads/2026/12/Niega-Azucena-Cisneros-proteger-a-implicados-en-Operacion-Enjambre-3.jpeg",
+      "slug": "02-ecatepec-niega-proteccion-funcionarios"
+    },
+    {
+      "titulo": "Ecatepec despliega 2 mil 233 efectivos por operativos decembrinos",
+      "seccion": "Seguridad",
+      "imagen": "https://edomex.quadratin.com.mx/www/wp-content/uploads/2026/12/Despliega-Ecatepec-a-2-mil-233-efectivos-por-fiestas-decembrinas-3.jpeg",
+      "slug": "03-ecatepec-despliega-efectivos-decembrinos"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-08",
+    "corte": "PM",
+    "noticias": [
+      {
+        "slug": "01-delfina-leyes-maltrato-animal",
+        "copy": "Delfina Gómez llama a aplicar leyes contra el maltrato animal\n\nLa gobernadora del Estado de México sostuvo en Toluca que el reto principal es lograr que las leyes de protección animal se cumplan. Durante un foro sobre bienestar animal, planteó reforzar la aplicación de la norma y anunció la apertura de más centros de bienestar en la entidad.\n\n#Toluca",
+        "fuente": "https://mvrnoticias.com.mx/2026/12/08/delfina-gomez-llama-a-aplicar-leyes-contra-el-maltrato-animal-en-edomex-anuncia-mas-centros-de-bienestar/",
+        "tipo": "ámbito municipal"
+      },
+      {
+        "slug": "02-ecatepec-niega-proteccion-funcionarios",
+        "copy": "Alcaldesa de Ecatepec niega proteger a funcionarios señalados\n\nLa presidenta municipal Azucena Cisneros rechazó que su gobierno proteja a funcionarios o policías relacionados con presuntos actos delictivos y afirmó que el ayuntamiento colabora con las autoridades de la Operación Enjambre.\n\nTambién cuestionó que 140 denuncias ante la Fiscalía mexiquense no hayan avanzado y anunció que las mesas de seguridad municipal reforzarán el combate a la extorsión.\n\n#Ecatepec",
+        "fuente": "https://edomex.quadratin.com.mx/niega-azucena-cisneros-proteger-a-implicados-en-operacion-enjambre/",
+        "tipo": "ámbito municipal"
+      },
+      {
+        "slug": "03-ecatepec-despliega-efectivos-decembrinos",
+        "copy": "Ecatepec despliega 2 mil 233 efectivos por operativos decembrinos\n\nEl Gobierno de Ecatepec presentó dos operativos para las fiestas decembrinas con 2 mil 233 elementos: 120 de la Secretaría de Marina y 2 mil 113 policías municipales.\n\nLa vigilancia cubrirá 23 tianguis y bazares en 10 colonias. El dispositivo también contempla seis puntos de control en la Vía Morelos para el operativo Guadalupano Peregrino Seguro, del 10 al 12 de diciembre.\n\n#Ecatepec",
+        "fuente": "https://edomex.quadratin.com.mx/despliega-ecatepec-a-2-mil-233-efectivos-por-fiestas-decembrinas/",
+        "tipo": "ámbito municipal"
+      }
+    ]
+  }
+}
