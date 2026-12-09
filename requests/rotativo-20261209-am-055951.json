@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "titulo": "Destituyen a presidente de Cruz Roja Toluca y retiran dos ambulancias",
+      "seccion": "Municipal",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/cruz-roja-toluca-destitucion-presidente-ambulancias_20261208_200934_0000.jpg",
+      "slug": "01-cruz-roja-toluca-ambulancias"
+    },
+    {
+      "titulo": "Tlalnepantla despliega 120 elementos en operativo decembrino",
+      "seccion": "Seguridad",
+      "imagen": "https://www.eluniversaledomex.com.mx/resizer/v2/E57GWCFEBVFEPE4QJHX6GDX4OY.jpg?auth=43ffff30ee0f9e1c17683767ea19f05d51d2b81304b944af2205e4bcee894e03&height=620&smart=true",
+      "slug": "02-tlalnepantla-operativo-decembrino"
+    },
+    {
+      "titulo": "Morena propone cambiar elección de la presidencia de la Suprema Corte",
+      "seccion": "Justicia",
+      "imagen": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/BR4UfH1IOa_-ZfjSturx4uRwp5A=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/AX5ISYZ7XJBUXP5SIKUQQFUTGI.jpg",
+      "slug": "03-morena-eleccion-presidencia-suprema-corte"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-09",
+    "corte": "AM",
+    "noticias": [
+      {
+        "slug": "01-cruz-roja-toluca-ambulancias",
+        "copy": "Destituyen a presidente de Cruz Roja Toluca y retiran dos ambulancias\n\nEl Consejo Local de la Cruz Roja Mexicana en Toluca informó la salida de Mario Vázquez de la Torre de la presidencia, mientras el exdirectivo señaló diferencias con la dirigencia estatal. El 8 de diciembre expuso que dos ambulancias adquiridas con donativos fueron retiradas de la delegación.\n\nVázquez pidió transparencia sobre recursos y cuestionó un convenio de traslados con el IMSS. También señaló que 500 mil pesos de las cuentas de la delegación se usaron para honorarios jurídicos, afirmación que no ha sido corroborada de manera independiente.\n\nEl exdirectivo advirtió que la centralización de llamadas y el retiro de unidades podrían afectar la atención, aunque el impacto en tiempos de respuesta no está confirmado. La dirigencia estatal no había difundido una respuesta a esos señalamientos al cierre de la nota.\n\n#Toluca",
+        "fuente": "https://seunonoticias.mx/2026/12/08/cruz-roja-toluca-destituyen-a-su-presidente-y-denuncia-retiro-de-ambulancias/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-tlalnepantla-operativo-decembrino",
+        "copy": "Tlalnepantla despliega 120 elementos en operativo decembrino\n\nEl Gobierno de Tlalnepantla puso en marcha el operativo Diciembre y Enero Seguro 2026-2027 para reforzar la vigilancia en plazas comerciales, bancos, mercados y tianguis. La estrategia comenzó el 8 de diciembre y permanecerá hasta el 7 de enero.\n\nEl despliegue reúne 100 policías en 50 patrullas y 20 agentes de tránsito en 10 unidades, con apoyo de la Policía Estatal y la Guardia Nacional. Las seis regiones del municipio tendrán recorridos preventivos y presencia a pie.\n\nEl dispositivo prioriza la prevención de robos a transeúntes, cuentahabientes, vehículos y comercios, además de ofrecer acompañamiento policial para retiros o depósitos bancarios. El C4 mantendrá coordinación con seguridad privada y atenderá reportes ciudadanos.\n\n#Tlalnepantla",
+        "fuente": "https://www.eluniversaledomex.com.mx/seguridad/tlalnepantla-pone-en-marcha-operativo-diciembre-y-enero-seguro/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "03-morena-eleccion-presidencia-suprema-corte",
+        "copy": "Morena propone cambiar elección de la presidencia de la Suprema Corte\n\nOlga Sánchez Cordero y Alfonso Ramírez Cuéllar presentaron una iniciativa para que el pleno de la Suprema Corte de Justicia de la Nación elija a su presidencia por cuatro años. La propuesta busca eliminar la rotación vinculada con los votos de la elección judicial.\n\nEl proyecto plantea modificar los artículos 94, 99 y 100 de la Constitución para resolver la contradicción con el artículo 97, que establece una elección interna del pleno por cuatro años y sin reelección inmediata. De aprobarse, Lenia Batres no asumiría automáticamente la presidencia en 2027.\n\nPor tratarse de una reforma constitucional, requiere mayoría calificada en el Congreso y aprobación de la mayoría de los congresos estatales. El ministro Hugo Aguilar Ortiz concluiría el periodo vigente antes de aplicar el nuevo método.\n\n#Mexico",
+        "fuente": "https://www.elfinanciero.com.mx/nacional/2026/12/08/se-le-escapa-la-presidencia-de-la-corte-a-lenia-batres-morena-propone-cambio-en-como-se-elige/",
+        "tipo": "nacional"
+      }
+    ]
+  }
+}
