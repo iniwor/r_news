@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "titulo": "Detienen a dos hombres armados tras reporte de disparos en San Juan Tilapa",
+      "seccion": "Seguridad",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/detenidos-disparos-san-juan-tilapa-toluca_20261209_183406_0000.jpg",
+      "slug": "01-detienen-hombres-armados-san-juan-tilapa"
+    },
+    {
+      "titulo": "Rescatan a 11 perros atrapados en antiguo cárcamo de Tlalnepantla",
+      "seccion": "Sociedad",
+      "imagen": "https://edomex.quadratin.com.mx/www/wp-content/uploads/2026/12/Salvan-en-Tlalnepantla-a-11-lomitos-atrapados-en-un-carcamo6.jpeg",
+      "slug": "02-rescatan-11-perros-tlalnepantla"
+    },
+    {
+      "titulo": "Senado aprueba en lo general reforma para regular seguros médicos",
+      "seccion": "Economía",
+      "imagen": "https://editorial.aristeguinoticias.com/wp-content/uploads/2026/12/sesion-senado-reforma-seguros-09122026.jpg",
+      "slug": "03-senado-reforma-seguros-medicos"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-10",
+    "corte": "AM",
+    "noticias": [
+      {
+        "slug": "01-detienen-hombres-armados-san-juan-tilapa",
+        "copy": "Detienen a dos hombres armados tras reporte de disparos en San Juan Tilapa\n\nLa Policía Municipal de Toluca detuvo a dos hombres en la delegación San Juan Tilapa luego de un reporte de detonaciones. El Grupo de Operaciones Especiales los localizó en un Volkswagen Jetta gris, en el cruce de Adolfo López Mateos y 16 de Septiembre.\n\nDurante la intervención, los agentes aseguraron dos armas cortas, cargadores y cartuchos útiles. Tres personas los señalaron por presuntamente golpear puertas y ventanas de un domicilio y realizar disparos.\n\nAmbos fueron puestos a disposición de la Fiscalía General de la República, que determinará su situación jurídica. Los detenidos deben considerarse inocentes mientras no exista una sentencia condenatoria.\n\n#Toluca",
+        "fuente": "https://seunonoticias.mx/2026/12/09/detienen-a-dos-hombres-armados-tras-reporte-de-disparos-en-san-juan-tilapa-toluca/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-rescatan-11-perros-tlalnepantla",
+        "copy": "Rescatan a 11 perros atrapados en antiguo cárcamo de Tlalnepantla\n\nPersonal de Protección Civil de Tlalnepantla rescató a 10 cachorros y a su madre atrapados en un antiguo cárcamo de agua de la colonia La Presa, en los límites con la Ciudad de México.\n\nLa maniobra requirió escaleras y permitió poner a salvo a los animales, que fueron trasladados a la Clínica de Bienestar Animal municipal. Médicos veterinarios realizarán una valoración para determinar la atención que requieren.\n\nLa intervención ocurrió tras un reporte ciudadano; las autoridades no informaron cómo llegaron los perros al lugar.\n\n#Tlalnepantla",
+        "fuente": "https://edomex.quadratin.com.mx/salvan-en-tlalnepantla-a-11-lomitos-atrapados-en-un-carcamo/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "03-senado-reforma-seguros-medicos",
+        "copy": "Senado aprueba en lo general reforma para regular seguros médicos\n\nEl Senado aprobó en lo general, con 120 votos a favor, una reforma para regular los seguros de gastos médicos mayores y modificar cinco ordenamientos legales. El dictamen busca transparentar coberturas, exclusiones, deducibles, coaseguros, renovaciones y comisiones de agentes.\n\nLa propuesta también plantea portabilidad para cambiar de aseguradora sin perder antigüedad, productos específicos para personas adultas mayores y libre elección de médicos y hospitales conforme a la póliza contratada.\n\nEl proyecto crea un procedimiento sumario de defensa ante la Condusef. La discusión de reservas continuaría en el Senado, por lo que el contenido final aún podía cambiar dentro del proceso legislativo.\n\n#Mexico",
+        "fuente": "https://aristeguinoticias.com/0912/mexico/senado-aprueba-en-lo-general-reforma-para-regular-seguros-de-gastos-medicos-mayores/",
+        "tipo": "nacional"
+      }
+    ]
+  }
+}
