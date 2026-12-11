@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "solicitud": "rotativo-20261210-pm-175933",
+  "request_sha256": "c0c9414796eadcb5d44c86871ea679697e6ab5830ba4acd0d14e9d96fd6f0e2d",
+  "plantilla": "https://iniwor.github.io/r_news/",
+  "ref": "main",
+  "total": 1,
+  "solicitadas": 1,
+  "parcial": false,
+  "generado": "2026-12-11T00:04:51.569Z",
+  "portadas": [
+    {
+      "titulo": "Edomex reactiva trámite de reserva de dominio tras ocho años",
+      "seccion": "Estatal",
+      "slug": "01-edomex-reactiva-tramite-reserva-dominio",
+      "archivo": "portadas/rotativo-20261210-pm-175933/01-edomex-reactiva-tramite-reserva-dominio.webp",
+      "archivo_png": "portadas/rotativo-20261210-pm-175933/01-edomex-reactiva-tramite-reserva-dominio.png",
+      "imagen_utilizada": "https://mexiquense.app/uploads/20_20261210195456_67037/unnamed.jpg",
+      "alternativa_usada": false,
+      "intentos_imagen": 1,
+      "url_directa": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261210-pm-175933/01-edomex-reactiva-tramite-reserva-dominio.webp",
+      "url_webp": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261210-pm-175933/01-edomex-reactiva-tramite-reserva-dominio.webp",
+      "url_png": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261210-pm-175933/01-edomex-reactiva-tramite-reserva-dominio.png",
+      "url_pages": "https://iniwor.github.io/r_news/portadas/rotativo-20261210-pm-175933/01-edomex-reactiva-tramite-reserva-dominio.webp",
+      "width": 1080,
+      "height": 1350,
+      "formato": "webp",
+      "calidad": 90,
+      "bytes": 131600,
+      "bytes_png": 819696,
+      "ahorro_pct": 84,
+      "objetivo_700kb": true
+    }
+  ],
+  "errores": []
+}
