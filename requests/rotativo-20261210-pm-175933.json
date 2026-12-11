@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "titulo": "Edomex reactiva trámite de reserva de dominio tras ocho años",
+      "seccion": "Estatal",
+      "imagen": "https://mexiquense.app/uploads/20_20261210195456_67037/unnamed.jpg",
+      "slug": "01-edomex-reactiva-tramite-reserva-dominio"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-10",
+    "corte": "PM",
+    "noticias": [
+      {
+        "slug": "01-edomex-reactiva-tramite-reserva-dominio",
+        "copy": "Edomex reactiva trámite de reserva de dominio tras ocho años\n\nEl Instituto Mexiquense de la Vivienda Social reactivó el trámite de cancelación de reserva de dominio, suspendido desde 2018, para familias que liquidaron créditos de vivienda otorgados hace aproximadamente cuatro décadas. El procedimiento podría beneficiar a hasta 30 mil familias del Estado de México.\n\nComo parte de la reactivación, se firmaron documentos de las primeras cinco familias. La gestión tarda entre tres y seis meses, según la integración del expediente, y el Imevis cubrirá los derechos de inscripción ante el Instituto de la Función Registral.\n\nLas personas interesadas pueden acudir a cualquiera de las 12 delegaciones regionales del Imevis para recibir orientación e iniciar el proceso.\n\n#Toluca",
+        "fuente": "https://mexiquensedigital.com/noticias/edomex-reactiva-tramite-de-cancelacion-de-reserva-de-dominio-tras-ocho-anos-suspendida/20_20261210195456_67037",
+        "tipo": "municipal"
+      }
+    ]
+  }
+}
