@@ -1,0 +1,64 @@
+{
+  "ok": true,
+  "solicitud": "rotativo-20261212-pm-175743",
+  "request_sha256": "75fc4f117366605976fc284842d0b6ca1adedb5510c21d30cf38b1ca7516b7d5",
+  "plantilla": "https://iniwor.github.io/r_news/",
+  "ref": "main",
+  "total": 2,
+  "solicitadas": 3,
+  "parcial": true,
+  "generado": "2026-12-13T00:02:19.272Z",
+  "portadas": [
+    {
+      "titulo": "Ecatepec activa operativo para atender a peregrinos guadalupanos",
+      "seccion": "Municipal",
+      "slug": "01-ecatepec-operativo-peregrino",
+      "archivo": "portadas/rotativo-20261212-pm-175743/01-ecatepec-operativo-peregrino.webp",
+      "archivo_png": "portadas/rotativo-20261212-pm-175743/01-ecatepec-operativo-peregrino.png",
+      "imagen_utilizada": "https://seunonoticias.mx/wp-content/uploads/2026/12/operativo-peregrino-seguro-ecatepec-2026_20261212_131220_0000.jpg",
+      "alternativa_usada": false,
+      "intentos_imagen": 1,
+      "url_directa": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261212-pm-175743/01-ecatepec-operativo-peregrino.webp",
+      "url_webp": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261212-pm-175743/01-ecatepec-operativo-peregrino.webp",
+      "url_png": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261212-pm-175743/01-ecatepec-operativo-peregrino.png",
+      "url_pages": "https://iniwor.github.io/r_news/portadas/rotativo-20261212-pm-175743/01-ecatepec-operativo-peregrino.webp",
+      "width": 1080,
+      "height": 1350,
+      "formato": "webp",
+      "calidad": 90,
+      "bytes": 122992,
+      "bytes_png": 731135,
+      "ahorro_pct": 83,
+      "objetivo_700kb": true
+    },
+    {
+      "titulo": "Partido Verde pide aplicar nueva ley contra maltrato animal",
+      "seccion": "Política",
+      "slug": "02-toluca-ley-bienestar-animal",
+      "archivo": "portadas/rotativo-20261212-pm-175743/02-toluca-ley-bienestar-animal.webp",
+      "archivo_png": "portadas/rotativo-20261212-pm-175743/02-toluca-ley-bienestar-animal.png",
+      "imagen_utilizada": "https://i0.wp.com/mvrnoticias.com.mx/wp-content/uploads/2026/12/img_6707.jpg?fit=1200%2C800&ssl=1",
+      "alternativa_usada": false,
+      "intentos_imagen": 1,
+      "url_directa": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261212-pm-175743/02-toluca-ley-bienestar-animal.webp",
+      "url_webp": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261212-pm-175743/02-toluca-ley-bienestar-animal.webp",
+      "url_png": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261212-pm-175743/02-toluca-ley-bienestar-animal.png",
+      "url_pages": "https://iniwor.github.io/r_news/portadas/rotativo-20261212-pm-175743/02-toluca-ley-bienestar-animal.webp",
+      "width": 1080,
+      "height": 1350,
+      "formato": "webp",
+      "calidad": 90,
+      "bytes": 121614,
+      "bytes_png": 839131,
+      "ahorro_pct": 86,
+      "objetivo_700kb": true
+    }
+  ],
+  "errores": [
+    {
+      "slug": "03-neza-cancela-tocada-guadalupana",
+      "titulo": "Neza cancela tocada guadalupana y colectivos denuncian bloqueo cultural",
+      "error": "No se pudo generar portada 03-neza-cancela-tocada-guadalupana: agotadas 1 URL(s) verificadas. [{\"candidata\":1,\"intento\":1,\"error\":\"Fotografía no cargada: [{\\\"ok\\\":false,\\\"error\\\":\\\"No se pudo cargar la imagen.\\\"}]\"},{\"candidata\":1,\"intento\":2,\"error\":\"Fotografía no cargada: [{\\\"ok\\\":false,\\\"error\\\":\\\"No se pudo cargar la imagen.\\\"}]\"}]"
+    }
+  ]
+}
