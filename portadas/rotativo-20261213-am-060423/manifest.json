@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "solicitud": "rotativo-20261213-am-060423",
+  "request_sha256": "df966872dd90e45423d192904f35a870d7668d89d43dafc989610cad80307791",
+  "plantilla": "https://iniwor.github.io/r_news/",
+  "ref": "main",
+  "total": 1,
+  "solicitadas": 1,
+  "parcial": false,
+  "generado": "2026-12-13T12:09:15.374Z",
+  "portadas": [
+    {
+      "titulo": "Samuel García niega que la UIF congelara sus cuentas",
+      "seccion": "Política",
+      "slug": "01-samuel-garcia-uif-cuentas",
+      "archivo": "portadas/rotativo-20261213-am-060423/01-samuel-garcia-uif-cuentas.webp",
+      "archivo_png": "portadas/rotativo-20261213-am-060423/01-samuel-garcia-uif-cuentas.png",
+      "imagen_utilizada": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/FBXcvOUVIzclhiih7EysOA7sCaM=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/3HTXCS327FAVLEUDFHJM6WPPJQ.jfif",
+      "alternativa_usada": false,
+      "intentos_imagen": 1,
+      "url_directa": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261213-am-060423/01-samuel-garcia-uif-cuentas.webp",
+      "url_webp": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261213-am-060423/01-samuel-garcia-uif-cuentas.webp",
+      "url_png": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261213-am-060423/01-samuel-garcia-uif-cuentas.png",
+      "url_pages": "https://iniwor.github.io/r_news/portadas/rotativo-20261213-am-060423/01-samuel-garcia-uif-cuentas.webp",
+      "width": 1080,
+      "height": 1350,
+      "formato": "webp",
+      "calidad": 90,
+      "bytes": 79804,
+      "bytes_png": 578588,
+      "ahorro_pct": 86,
+      "objetivo_700kb": true
+    }
+  ],
+  "errores": []
+}
