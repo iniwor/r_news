@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "titulo": "Samuel García niega que la UIF congelara sus cuentas",
+      "seccion": "Política",
+      "imagen": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/FBXcvOUVIzclhiih7EysOA7sCaM=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/3HTXCS327FAVLEUDFHJM6WPPJQ.jfif",
+      "slug": "01-samuel-garcia-uif-cuentas"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-13",
+    "corte": "AM",
+    "noticias": [
+      {
+        "slug": "01-samuel-garcia-uif-cuentas",
+        "copy": "Samuel García niega que la UIF congelara sus cuentas\n\nEl gobernador de Nuevo León, Samuel García, negó que la Unidad de Inteligencia Financiera (UIF) haya congelado sus cuentas bancarias. La declaración ocurrió el 12 de diciembre, luego de que se difundiera que la Auditoría Superior de la Federación (ASF) solicitó bloquearlas por presuntas triangulaciones de recursos públicos.\n\nGarcía señaló que el único documento que la ASF le ha notificado corresponde a tres observaciones de la Cuenta Pública 2025.\n\n#Mexico",
+        "fuente": "https://www.elfinanciero.com.mx/estados/2026/12/12/no-tengo-nada-que-esconder-samuel-garcia-niega-que-la-uif-congelara-sus-cuentas-bancarias/",
+        "tipo": "nacional"
+      }
+    ]
+  }
+}
