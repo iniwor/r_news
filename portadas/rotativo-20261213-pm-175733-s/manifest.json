@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "solicitud": "rotativo-20261213-pm-175733-s",
+  "request_sha256": "15a02d1188c665c82c6167f80dc0a65b1c566e8be56e04740db0cd9eb51a15f3",
+  "plantilla": "https://iniwor.github.io/r_news/",
+  "ref": "main",
+  "total": 1,
+  "solicitadas": 1,
+  "parcial": false,
+  "generado": "2026-12-14T00:06:06.237Z",
+  "portadas": [
+    {
+      "titulo": "Toluca asegura 15 kilos de pirotecnia ilegal",
+      "seccion": "Seguridad",
+      "slug": "01-toluca-asegura-pirotecnia",
+      "archivo": "portadas/rotativo-20261213-pm-175733-s/01-toluca-asegura-pirotecnia.webp",
+      "archivo_png": "portadas/rotativo-20261213-pm-175733-s/01-toluca-asegura-pirotecnia.png",
+      "imagen_utilizada": "https://seunonoticias.mx/wp-content/uploads/2026/12/aseguran-pirotecnia-ilegal-toluca-operativo-marte_20261213_144335_0000.jpg",
+      "alternativa_usada": false,
+      "intentos_imagen": 1,
+      "url_directa": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261213-pm-175733-s/01-toluca-asegura-pirotecnia.webp",
+      "url_webp": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261213-pm-175733-s/01-toluca-asegura-pirotecnia.webp",
+      "url_png": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261213-pm-175733-s/01-toluca-asegura-pirotecnia.png",
+      "url_pages": "https://iniwor.github.io/r_news/portadas/rotativo-20261213-pm-175733-s/01-toluca-asegura-pirotecnia.webp",
+      "width": 1080,
+      "height": 1350,
+      "formato": "webp",
+      "calidad": 90,
+      "bytes": 196474,
+      "bytes_png": 1074420,
+      "ahorro_pct": 82,
+      "objetivo_700kb": true
+    }
+  ],
+  "errores": []
+}
