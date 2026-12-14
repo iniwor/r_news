@@ -1,0 +1,64 @@
+{
+  "ok": true,
+  "solicitud": "rotativo-20261213-pm-175733",
+  "request_sha256": "2fc8b82dbd6adbb55d867af1cf1165f7d8f5f26db620424b5fd15e9c0f231dd8",
+  "plantilla": "https://iniwor.github.io/r_news/",
+  "ref": "main",
+  "total": 2,
+  "solicitadas": 3,
+  "parcial": true,
+  "generado": "2026-12-14T00:00:28.370Z",
+  "portadas": [
+    {
+      "titulo": "Maestros del Edomex convocan protesta por promoción docente",
+      "seccion": "Educación",
+      "slug": "02-maestros-protesta-promocion-docente",
+      "archivo": "portadas/rotativo-20261213-pm-175733/02-maestros-protesta-promocion-docente.webp",
+      "archivo_png": "portadas/rotativo-20261213-pm-175733/02-maestros-protesta-promocion-docente.png",
+      "imagen_utilizada": "https://i0.wp.com/adnoticias.mx/wp-content/uploads/2026/12/protesta.png?fit=1200%2C675&ssl=1",
+      "alternativa_usada": false,
+      "intentos_imagen": 1,
+      "url_directa": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261213-pm-175733/02-maestros-protesta-promocion-docente.webp",
+      "url_webp": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261213-pm-175733/02-maestros-protesta-promocion-docente.webp",
+      "url_png": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261213-pm-175733/02-maestros-protesta-promocion-docente.png",
+      "url_pages": "https://iniwor.github.io/r_news/portadas/rotativo-20261213-pm-175733/02-maestros-protesta-promocion-docente.webp",
+      "width": 1080,
+      "height": 1350,
+      "formato": "webp",
+      "calidad": 90,
+      "bytes": 94652,
+      "bytes_png": 684979,
+      "ahorro_pct": 86,
+      "objetivo_700kb": true
+    },
+    {
+      "titulo": "Repavimentación de autopista Atizapán–Atlacomulco quedará lista en 2027",
+      "seccion": "Movilidad",
+      "slug": "03-repavimentacion-autopista-atizapan-atlacomulco",
+      "archivo": "portadas/rotativo-20261213-pm-175733/03-repavimentacion-autopista-atizapan-atlacomulco.webp",
+      "archivo_png": "portadas/rotativo-20261213-pm-175733/03-repavimentacion-autopista-atizapan-atlacomulco.png",
+      "imagen_utilizada": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/f7MyxFhs6_zOxRn8xVqGu7Y5YEk=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/VH7XVBXQF5EIRDOIDOWFT7BMPY.jpg",
+      "alternativa_usada": false,
+      "intentos_imagen": 1,
+      "url_directa": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261213-pm-175733/03-repavimentacion-autopista-atizapan-atlacomulco.webp",
+      "url_webp": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261213-pm-175733/03-repavimentacion-autopista-atizapan-atlacomulco.webp",
+      "url_png": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261213-pm-175733/03-repavimentacion-autopista-atizapan-atlacomulco.png",
+      "url_pages": "https://iniwor.github.io/r_news/portadas/rotativo-20261213-pm-175733/03-repavimentacion-autopista-atizapan-atlacomulco.webp",
+      "width": 1080,
+      "height": 1350,
+      "formato": "webp",
+      "calidad": 90,
+      "bytes": 196530,
+      "bytes_png": 963473,
+      "ahorro_pct": 80,
+      "objetivo_700kb": true
+    }
+  ],
+  "errores": [
+    {
+      "slug": "01-reclamo-transito-ataque-toluca",
+      "titulo": "Reclamo de tránsito termina en ataque armado en Toluca",
+      "error": "No se pudo generar portada 01-reclamo-transito-ataque-toluca: agotadas 1 URL(s) verificadas. [{\"candidata\":1,\"intento\":1,\"error\":\"Fotografía no cargada: [{\\\"ok\\\":false,\\\"error\\\":\\\"No se pudo cargar la imagen.\\\"}]\"},{\"candidata\":1,\"intento\":2,\"error\":\"Fotografía no cargada: [{\\\"ok\\\":false,\\\"error\\\":\\\"No se pudo cargar la imagen.\\\"}]\"}]"
+    }
+  ]
+}
