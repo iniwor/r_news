@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "solicitud": "rotativo-20261213-pm-175733-r",
+  "request_sha256": "a0b9c31a60d9ceecb8549a4732d6692d1d8f0c58b5633df2610ca8b551df8d2c",
+  "plantilla": "https://iniwor.github.io/r_news/",
+  "ref": "main",
+  "total": 1,
+  "solicitadas": 1,
+  "parcial": false,
+  "generado": "2026-12-14T00:02:25.245Z",
+  "portadas": [
+    {
+      "titulo": "Reclamo de tránsito termina en ataque armado en Toluca",
+      "seccion": "Seguridad",
+      "slug": "01-reclamo-transito-ataque-toluca",
+      "archivo": "portadas/rotativo-20261213-pm-175733-r/01-reclamo-transito-ataque-toluca.webp",
+      "archivo_png": "portadas/rotativo-20261213-pm-175733-r/01-reclamo-transito-ataque-toluca.png",
+      "imagen_utilizada": "https://lajornadaestadodemexico.com/resizer/1HggqcqWrp3ZNLlaISnB93pB9Jg=/1200x675/filters:format(webp)/https://wp.lajornada.prod.andes.news/wp-content/uploads/2026/12/reclamo-vial-termina-en-ataque-en-pino-suarez-toluca.jpg",
+      "alternativa_usada": false,
+      "intentos_imagen": 1,
+      "url_directa": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261213-pm-175733-r/01-reclamo-transito-ataque-toluca.webp",
+      "url_webp": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261213-pm-175733-r/01-reclamo-transito-ataque-toluca.webp",
+      "url_png": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261213-pm-175733-r/01-reclamo-transito-ataque-toluca.png",
+      "url_pages": "https://iniwor.github.io/r_news/portadas/rotativo-20261213-pm-175733-r/01-reclamo-transito-ataque-toluca.webp",
+      "width": 1080,
+      "height": 1350,
+      "formato": "webp",
+      "calidad": 90,
+      "bytes": 90838,
+      "bytes_png": 613373,
+      "ahorro_pct": 85,
+      "objetivo_700kb": true
+    }
+  ],
+  "errores": []
+}
