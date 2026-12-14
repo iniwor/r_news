@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "titulo": "Detienen en Ecatepec a hombre por probable feminicidio",
+      "seccion": "Seguridad",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/feminicidio-ecatepec-jardines-de-morelos_20261213_205617_0000.jpg",
+      "slug": "01-detienen-hombre-probable-feminicidio-ecatepec"
+    },
+    {
+      "titulo": "Autopista Atizapán–Atlacomulco estará concluida en 2027",
+      "seccion": "Movilidad",
+      "imagen": "https://mexiquense.app/uploads/21_20261213235912_86989/W2_2084_4.jpg",
+      "slug": "02-autopista-atizapan-atlacomulco-2027"
+    },
+    {
+      "titulo": "Morena, PT y Verde confirman alianza en Nuevo León",
+      "seccion": "Política",
+      "imagen": "https://editorial.aristeguinoticias.com/wp-content/uploads/2026/12/morena-pt-pvem-clara-luz-flores-nuevo-leon-13122026.jpg",
+      "slug": "03-alianza-morena-pt-verde-nuevo-leon"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-14",
+    "corte": "AM",
+    "noticias": [
+      {
+        "slug": "01-detienen-hombre-probable-feminicidio-ecatepec",
+        "copy": "Detienen en Ecatepec a hombre por probable feminicidio\n\nUn hombre de 67 años fue detenido por la Policía Municipal de Ecatepec por su probable responsabilidad en el feminicidio de su pareja, ocurrido dentro de un domicilio en la colonia Jardines de Morelos.\n\nEl gobierno municipal informó que el sospechoso se entregó a las autoridades y quedó a disposición del Ministerio Público, que continuará con las investigaciones.\n\n#Ecatepec",
+        "fuente": "https://seunonoticias.mx/2026/12/13/detienen-a-hombre-de-67-anos-por-probable-feminicidio-en-ecatepec/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-autopista-atizapan-atlacomulco-2027",
+        "copy": "Autopista Atizapán–Atlacomulco estará concluida en 2027\n\nLa gobernadora del Estado de México, Delfina Gómez Álvarez, informó el 13 de diciembre que la repavimentación de la autopista Atizapán–Atlacomulco estará concluida en 2027.\n\nEl corredor vial conecta Atizapán de Zaragoza con Atlacomulco y la fecha anunciada establece el horizonte oficial para terminar los trabajos.\n\n#AtizapanDeZaragoza",
+        "fuente": "https://mexiquensedigital.com/noticias/autopista-atizapan-atlacomulco-estara-concluida-en-2027/21_20261213235912_86989",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "03-alianza-morena-pt-verde-nuevo-leon",
+        "copy": "Morena, PT y Verde confirman alianza en Nuevo León\n\nMorena, el Partido del Trabajo y el Partido Verde confirmaron una alianza en Nuevo León con Clara Luz Flores como figura para la gubernatura.\n\nFlores inició el 13 de diciembre actividades de precampaña, con lo que la coalición definió una ruta común para el proceso electoral estatal.\n\n#Mexico",
+        "fuente": "https://aristeguinoticias.com/1312/mexico/morena-pt-pvem-clara-luz-flores-nuevo-leon/",
+        "tipo": "nacional"
+      }
+    ]
+  }
+}
