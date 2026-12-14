@@ -1,0 +1,27 @@
+{
+  "items": [
+    {
+      "titulo": "Reclamo de tránsito termina en ataque armado en Toluca",
+      "seccion": "Seguridad",
+      "imagen": "https://lajornadaestadodemexico.com/resizer/1HggqcqWrp3ZNLlaISnB93pB9Jg=/1200x675/filters:format(webp)/https://wp.lajornada.prod.andes.news/wp-content/uploads/2026/12/reclamo-vial-termina-en-ataque-en-pino-suarez-toluca.jpg",
+      "imagenes_alternativas": [
+        "https://edomex.quadratin.com.mx/www/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-09.46.16.jpeg"
+      ],
+      "slug": "01-reclamo-transito-ataque-toluca"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-13",
+    "corte": "PM",
+    "noticias": [
+      {
+        "slug": "01-reclamo-transito-ataque-toluca",
+        "copy": "Reclamo de tránsito termina en ataque armado en Toluca\n\nUn reclamo de tránsito terminó en una agresión armada contra los ocupantes de un automóvil en el cruce de las avenidas Pino Suárez y Las Torres, en Toluca. El incidente ocurrió durante la tarde del 13 de diciembre.\n\n#Toluca",
+        "fuente": "https://mexiquensedigital.com/noticias/reclamo-de-transito-termina-con-ataque-armado-en-toluca/21_20261213180600_72709",
+        "tipo": "municipal"
+      }
+    ]
+  }
+}
