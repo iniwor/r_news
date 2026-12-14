@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "titulo": "Toluca asegura 15 kilos de pirotecnia ilegal",
+      "seccion": "Seguridad",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/aseguran-pirotecnia-ilegal-toluca-operativo-marte_20261213_144335_0000.jpg",
+      "slug": "01-toluca-asegura-pirotecnia"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-13",
+    "corte": "PM",
+    "noticias": [
+      {
+        "slug": "01-toluca-asegura-pirotecnia",
+        "copy": "Toluca asegura 15 kilos de pirotecnia ilegal\n\nEl Gobierno municipal de Toluca aseguró 15 kilos de pirotecnia durante la primera intervención del Operativo Marte, implementado para prevenir accidentes y combatir la venta irregular de estos productos.\n\nEl dispositivo se puso en marcha el 13 de diciembre en zonas de alta afluencia del municipio.\n\n#Toluca",
+        "fuente": "https://seunonoticias.mx/2026/12/13/aseguran-15-kilos-de-pirotecnia-ilegal-toluca-durante-operativo-marte/",
+        "tipo": "municipal"
+      }
+    ]
+  }
+}
