@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "solicitud": "rotativo-20261214-am-055557-s",
+  "request_sha256": "9a271aca0f4bf24a43c609d5b577ab562fc7d14d96e19019d6b9bea4120d86a6",
+  "plantilla": "https://iniwor.github.io/r_news/",
+  "ref": "main",
+  "total": 1,
+  "solicitadas": 1,
+  "parcial": false,
+  "generado": "2026-12-14T12:03:48.586Z",
+  "portadas": [
+    {
+      "titulo": "Justicia mexiquense escucha propuestas de personal judicial en Tlalnepantla",
+      "seccion": "Justicia",
+      "slug": "02-justicia-cercana-personal-judicial-tlalnepantla",
+      "archivo": "portadas/rotativo-20261214-am-055557-s/02-justicia-cercana-personal-judicial-tlalnepantla.webp",
+      "archivo_png": "portadas/rotativo-20261214-am-055557-s/02-justicia-cercana-personal-judicial-tlalnepantla.png",
+      "imagen_utilizada": "https://seunonoticias.mx/wp-content/uploads/2026/12/audiencias-justicia-cercana-poder-judicial-edomex_20261213_194928_0000.jpg",
+      "alternativa_usada": false,
+      "intentos_imagen": 1,
+      "url_directa": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261214-am-055557-s/02-justicia-cercana-personal-judicial-tlalnepantla.webp",
+      "url_webp": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261214-am-055557-s/02-justicia-cercana-personal-judicial-tlalnepantla.webp",
+      "url_png": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261214-am-055557-s/02-justicia-cercana-personal-judicial-tlalnepantla.png",
+      "url_pages": "https://iniwor.github.io/r_news/portadas/rotativo-20261214-am-055557-s/02-justicia-cercana-personal-judicial-tlalnepantla.webp",
+      "width": 1080,
+      "height": 1350,
+      "formato": "webp",
+      "calidad": 90,
+      "bytes": 80036,
+      "bytes_png": 486073,
+      "ahorro_pct": 84,
+      "objetivo_700kb": true
+    }
+  ],
+  "errores": []
+}
