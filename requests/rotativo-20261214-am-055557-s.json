@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "titulo": "Justicia mexiquense escucha propuestas de personal judicial en Tlalnepantla",
+      "seccion": "Justicia",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/audiencias-justicia-cercana-poder-judicial-edomex_20261213_194928_0000.jpg",
+      "slug": "02-justicia-cercana-personal-judicial-tlalnepantla"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-14",
+    "corte": "AM",
+    "noticias": [
+      {
+        "slug": "02-justicia-cercana-personal-judicial-tlalnepantla",
+        "copy": "Justicia mexiquense escucha propuestas de personal judicial en Tlalnepantla\n\nEl Poder Judicial del Estado de México realizó en Tlalnepantla la tercera jornada institucional del programa Audiencias Justicia Cercana, encabezada por el magistrado presidente Héctor Macedo.\n\nDurante la jornada, personal judicial expuso necesidades, inquietudes y propuestas sobre la impartición de justicia. El programa busca mantener comunicación directa con quienes trabajan en los órganos jurisdiccionales.\n\n#Tlalnepantla",
+        "fuente": "https://seunonoticias.mx/2026/12/13/justicia-cercana-hector-macedo-escucha-propuestas-del-personal-judicial-en-tlalnepantla/",
+        "tipo": "municipal"
+      }
+    ]
+  }
+}
