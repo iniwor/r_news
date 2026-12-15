@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "solicitud": "rotativo-20261215-am-060710-reintento",
+  "request_sha256": "e55fd0f6e90000dcfa3a9dc9043836974dd910c3fa9352f8d2fa92299ef51b77",
+  "plantilla": "https://iniwor.github.io/r_news/",
+  "ref": "main",
+  "total": 1,
+  "solicitadas": 1,
+  "parcial": false,
+  "generado": "2026-12-15T12:04:06.827Z",
+  "portadas": [
+    {
+      "titulo": "Sheinbaum designa a Guadalupe Silva Oliver como directora del IPN",
+      "seccion": "Política",
+      "slug": "03-sheinbaum-designa-directora-ipn",
+      "archivo": "portadas/rotativo-20261215-am-060710-reintento/03-sheinbaum-designa-directora-ipn.webp",
+      "archivo_png": "portadas/rotativo-20261215-am-060710-reintento/03-sheinbaum-designa-directora-ipn.png",
+      "imagen_utilizada": "https://www.razon.com.mx/resizer/v2/DXFCVZVIPJBMJDJLXHSZWKX6G4.jpg?auth=a1579d912143c5b3bc90871ed8d350ae47834307a6465af6d82fd6ebea820029&smart=true&width=1200&height=630",
+      "alternativa_usada": false,
+      "intentos_imagen": 1,
+      "url_directa": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261215-am-060710-reintento/03-sheinbaum-designa-directora-ipn.webp",
+      "url_webp": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261215-am-060710-reintento/03-sheinbaum-designa-directora-ipn.webp",
+      "url_png": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261215-am-060710-reintento/03-sheinbaum-designa-directora-ipn.png",
+      "url_pages": "https://iniwor.github.io/r_news/portadas/rotativo-20261215-am-060710-reintento/03-sheinbaum-designa-directora-ipn.webp",
+      "width": 1080,
+      "height": 1350,
+      "formato": "webp",
+      "calidad": 90,
+      "bytes": 101752,
+      "bytes_png": 709239,
+      "ahorro_pct": 86,
+      "objetivo_700kb": true
+    }
+  ],
+  "errores": []
+}
