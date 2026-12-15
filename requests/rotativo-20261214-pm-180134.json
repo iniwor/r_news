@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "titulo": "Maestros clausuran oficinas de USICAMM en Toluca",
+      "seccion": "Educación",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/protesta-maestros-toluca-servicio-profesional-docente_20261214_121133_0000.jpg",
+      "slug": "01-maestros-clausuran-usicamm-toluca"
+    },
+    {
+      "titulo": "Proponen Ley de Soberanía Alimentaria para Edomex",
+      "seccion": "Política",
+      "imagen": "https://i0.wp.com/mvrnoticias.com.mx/wp-content/uploads/2026/12/ea391d12-f596-4899-9c47-4161f2f758df.jpg?fit=1200%2C990&ssl=1",
+      "slug": "02-ley-soberania-alimentaria-edomex"
+    },
+    {
+      "titulo": "Izcalli refuerza protección del hábitat de aves migratorias",
+      "seccion": "Medio ambiente",
+      "imagen": "https://edomex.quadratin.com.mx/www/wp-content/uploads/2026/12/Protege-Cuautitlan-Izcalli-el-habitat-de-aves-migratorias-1.jpeg",
+      "slug": "03-izcalli-protege-aves-migratorias"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-14",
+    "corte": "PM",
+    "noticias": [
+      {
+        "slug": "01-maestros-clausuran-usicamm-toluca",
+        "copy": "Maestros clausuran oficinas de USICAMM en Toluca\n\nDocentes del Estado de México realizaron el 14 de diciembre una clausura simbólica de las oficinas de la Coordinación Estatal del Servicio Profesional Docente, en Toluca. Colocaron lonas en los accesos para exigir mayor presupuesto y transparencia en los procesos de promoción horizontal y vertical.\n\nLos inconformes también señalaron falta de información sobre las vacantes disponibles y la asignación de plazas. La protesta se mantuvo como una acción pública de presión para pedir respuestas a las autoridades educativas.\n\n#Toluca",
+        "fuente": "https://seunonoticias.mx/2026/12/14/clausuran-maestros-oficinas-del-servicio-profesional-docente-en-toluca/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-ley-soberania-alimentaria-edomex",
+        "copy": "Proponen Ley de Soberanía Alimentaria para Edomex\n\nEl coordinador parlamentario del Partido Verde Ecologista de México en el Congreso mexiquense, José Alberto Couttolenc Buentello, propuso el 14 de diciembre una Ley de Soberanía Alimentaria para el Estado de México. El planteamiento fue presentado en Toluca como una medida para fortalecer el acceso a la alimentación.\n\nLa propuesta busca establecer disposiciones públicas relacionadas con la disponibilidad de alimentos y la atención de las necesidades alimentarias en la entidad. El proyecto quedó planteado ante el Congreso mexiquense para su análisis legislativo.\n\n#Toluca",
+        "fuente": "https://mvrnoticias.com.mx/2026/12/14/pepe-couttolenc-propone-ley-de-soberania-alimentaria-para-garantizar-alimentacion-en-edomex/?utm_source=rss&utm_medium=rss&utm_campaign=pepe-couttolenc-propone-ley-de-soberania-alimentaria-para-garantizar-alimentacion-en-edomex",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "03-izcalli-protege-aves-migratorias",
+        "copy": "Izcalli refuerza protección del hábitat de aves migratorias\n\nEl gobierno municipal de Cuautitlán Izcalli informó el 14 de diciembre que reforzará la protección del Espejo de los Lirios durante la temporada de aves migratorias. En el área natural protegida se contabilizaron 30 pelícanos blancos americanos y se tienen identificadas alrededor de 248 especies de aves.\n\nEl municipio recordó que el sitio cuenta con un Programa de Manejo y pidió respetar las disposiciones para conservar los humedales y las zonas de anidación. Entre las medidas señaladas está llevar a los perros con correa y evitar intervenciones que afecten a la fauna.\n\n#CuautitlanIzcalli",
+        "fuente": "https://edomex.quadratin.com.mx/protege-cuautitlan-izcalli-el-habitat-de-aves-migratorias/",
+        "tipo": "municipal"
+      }
+    ]
+  }
+}
