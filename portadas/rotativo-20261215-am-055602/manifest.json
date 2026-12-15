@@ -1,0 +1,64 @@
+{
+  "ok": true,
+  "solicitud": "rotativo-20261215-am-055602",
+  "request_sha256": "dedd548235e6e63d7343c994deeb5076c5215ab8eb5920341b033e54273e4a7b",
+  "plantilla": "https://iniwor.github.io/r_news/",
+  "ref": "main",
+  "total": 2,
+  "solicitadas": 3,
+  "parcial": true,
+  "generado": "2026-12-15T12:02:16.230Z",
+  "portadas": [
+    {
+      "titulo": "Tlalnepantla mantiene vigilancia en plazas y bancos hasta enero",
+      "seccion": "Seguridad",
+      "slug": "01-tlalnepantla-vigilancia-plazas-bancos",
+      "archivo": "portadas/rotativo-20261215-am-055602/01-tlalnepantla-vigilancia-plazas-bancos.webp",
+      "archivo_png": "portadas/rotativo-20261215-am-055602/01-tlalnepantla-vigilancia-plazas-bancos.png",
+      "imagen_utilizada": "https://edomex.quadratin.com.mx/www/wp-content/uploads/2026/12/Mantiene-Tlalnepantla-vigilancia-en-plazas-y-bancos-hasta-el-7-de-enero-1.jpeg",
+      "alternativa_usada": false,
+      "intentos_imagen": 1,
+      "url_directa": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261215-am-055602/01-tlalnepantla-vigilancia-plazas-bancos.webp",
+      "url_webp": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261215-am-055602/01-tlalnepantla-vigilancia-plazas-bancos.webp",
+      "url_png": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261215-am-055602/01-tlalnepantla-vigilancia-plazas-bancos.png",
+      "url_pages": "https://iniwor.github.io/r_news/portadas/rotativo-20261215-am-055602/01-tlalnepantla-vigilancia-plazas-bancos.webp",
+      "width": 1080,
+      "height": 1350,
+      "formato": "webp",
+      "calidad": 90,
+      "bytes": 151552,
+      "bytes_png": 857252,
+      "ahorro_pct": 82,
+      "objetivo_700kb": true
+    },
+    {
+      "titulo": "Policía de Ecatepec reúne con su familia a adulto mayor extraviado",
+      "seccion": "Seguridad",
+      "slug": "02-ecatepec-adulto-mayor-familia",
+      "archivo": "portadas/rotativo-20261215-am-055602/02-ecatepec-adulto-mayor-familia.webp",
+      "archivo_png": "portadas/rotativo-20261215-am-055602/02-ecatepec-adulto-mayor-familia.png",
+      "imagen_utilizada": "https://seunonoticias.mx/wp-content/uploads/2026/12/adulto-mayor-extraviado-ecatepec-regresa-familia_20261214_201925_0000.jpg",
+      "alternativa_usada": false,
+      "intentos_imagen": 1,
+      "url_directa": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261215-am-055602/02-ecatepec-adulto-mayor-familia.webp",
+      "url_webp": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261215-am-055602/02-ecatepec-adulto-mayor-familia.webp",
+      "url_png": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261215-am-055602/02-ecatepec-adulto-mayor-familia.png",
+      "url_pages": "https://iniwor.github.io/r_news/portadas/rotativo-20261215-am-055602/02-ecatepec-adulto-mayor-familia.webp",
+      "width": 1080,
+      "height": 1350,
+      "formato": "webp",
+      "calidad": 90,
+      "bytes": 97268,
+      "bytes_png": 614914,
+      "ahorro_pct": 84,
+      "objetivo_700kb": true
+    }
+  ],
+  "errores": [
+    {
+      "slug": "03-sheinbaum-designa-directora-ipn",
+      "titulo": "Sheinbaum designa a Guadalupe Silva Oliver como directora del IPN",
+      "error": "No se pudo generar portada 03-sheinbaum-designa-directora-ipn: agotadas 1 URL(s) verificadas. [{\"candidata\":1,\"intento\":1,\"error\":\"Fotografía no cargada: [{\\\"ok\\\":false,\\\"error\\\":\\\"No se pudo cargar la imagen.\\\"}]\"},{\"candidata\":1,\"intento\":2,\"error\":\"Fotografía no cargada: [{\\\"ok\\\":false,\\\"error\\\":\\\"No se pudo cargar la imagen.\\\"}]\"}]"
+    }
+  ]
+}
