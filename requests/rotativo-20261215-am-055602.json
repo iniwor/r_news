@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "titulo": "Tlalnepantla mantiene vigilancia en plazas y bancos hasta enero",
+      "seccion": "Seguridad",
+      "imagen": "https://edomex.quadratin.com.mx/www/wp-content/uploads/2026/12/Mantiene-Tlalnepantla-vigilancia-en-plazas-y-bancos-hasta-el-7-de-enero-1.jpeg",
+      "slug": "01-tlalnepantla-vigilancia-plazas-bancos"
+    },
+    {
+      "titulo": "Policía de Ecatepec reúne con su familia a adulto mayor extraviado",
+      "seccion": "Seguridad",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/adulto-mayor-extraviado-ecatepec-regresa-familia_20261214_201925_0000.jpg",
+      "slug": "02-ecatepec-adulto-mayor-familia"
+    },
+    {
+      "titulo": "Sheinbaum designa a Guadalupe Silva Oliver como directora del IPN",
+      "seccion": "Política",
+      "imagen": "https://www.jornada.com.mx/imagemeta/1200x630BN.jpg",
+      "slug": "03-sheinbaum-designa-directora-ipn"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-15",
+    "corte": "AM",
+    "noticias": [
+      {
+        "slug": "01-tlalnepantla-vigilancia-plazas-bancos",
+        "copy": "Tlalnepantla mantiene vigilancia en plazas y bancos hasta enero\n\nTlalnepantla de Baz mantiene el operativo Diciembre y Enero Seguro hasta el 7 de enero de 2027, con recorridos en plazas comerciales, mercados, tianguis y zonas bancarias para prevenir robos durante las compras de fin de año y los festejos de Reyes.\n\nEl Ayuntamiento informó que participan 120 agentes en 60 unidades: 100 de Seguridad Pública y 20 de Tránsito. Los elementos recorren las seis regiones del municipio y ofrecen acompañamiento policial para retiros o depósitos bancarios.\n\n#Tlalnepantla",
+        "fuente": "https://edomex.quadratin.com.mx/mantiene-tlalnepantla-vigilancia-en-plazas-y-bancos-hasta-el-7-de-enero/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-ecatepec-adulto-mayor-familia",
+        "copy": "Policía de Ecatepec reúne con su familia a adulto mayor extraviado\n\nElementos de la Policía Municipal de Ecatepec auxiliaron a un adulto mayor de 93 años que se encontraba extraviado en calles del municipio.\n\nLa corporación informó que agentes del sector 26 localizaron a sus familiares y concretaron el reencuentro en la alcaldía Gustavo A. Madero, Ciudad de México.\n\n#Ecatepec",
+        "fuente": "https://seunonoticias.mx/2026/12/14/policia-de-ecatepec-reune-con-su-familia-a-adulto-mayor-de-93-anos/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "03-sheinbaum-designa-directora-ipn",
+        "copy": "Sheinbaum designa a Guadalupe Silva Oliver como directora del IPN\n\nClaudia Sheinbaum designó a Guadalupe Silva Oliver como directora general del Instituto Politécnico Nacional para el periodo 2026-2029, después de una consulta a la comunidad politécnica.\n\nLa doctora en ingeniería se convirtió en la segunda mujer en dirigir la institución. La designación fue informada durante la madrugada del 15 de diciembre.\n\n#Mexico",
+        "fuente": "https://www.jornada.com.mx/2026/12/15/politica/007n1pol?partner=rss",
+        "tipo": "nacional"
+      }
+    ]
+  }
+}
