@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "titulo": "Stellantis suspenderá seis semanas su producción en Toluca",
+      "seccion": "Economía",
+      "imagen": "https://i0.wp.com/adnoticias.mx/wp-content/uploads/2026/12/stellantis-toluca.jpg?fit=1200%2C675&ssl=1",
+      "slug": "01-stellantis-seis-semanas-toluca"
+    },
+    {
+      "titulo": "Choque múltiple cierra dos carriles del Circuito Exterior Mexiquense",
+      "seccion": "Movilidad",
+      "imagen": "https://edomex.quadratin.com.mx/www/wp-content/uploads/2026/12/Colapsa-Circuito-Exterior-Mexiquense-por-choque-multiple-en-Tultitlan.jpeg",
+      "slug": "02-choque-multiple-tultitlan"
+    },
+    {
+      "titulo": "México y EU se acercan a un acuerdo comercial",
+      "seccion": "Economía",
+      "imagen": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/lmLknfBs7IUp0l0-8b4gbNkVQVM=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/QSJ2ZXJRCNCZJB6P6XKVYJN7K4.jpg",
+      "slug": "03-acuerdo-comercial-mexico-eu"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-16",
+    "corte": "AM",
+    "noticias": [
+      {
+        "slug": "01-stellantis-seis-semanas-toluca",
+        "copy": "Stellantis suspenderá seis semanas su producción en Toluca\n\nStellantis informó que la planta de Toluca detendrá sus líneas de producción durante seis semanas, entre el 4 de enero y el 14 de febrero de 2027, como parte de un ajuste para reducir inventarios y equilibrar la oferta con la demanda.\n\nLa Secretaría de Economía indicó que la pausa no implicará despidos y que se mantendrán actividades de mantenimiento y capacitación. El impacto potencial en proveedores y servicios del corredor industrial Toluca-Lerma aún no ha sido cuantificado.\n\n#Toluca",
+        "fuente": "https://adnoticias.mx/stellantis-suspendera-seis-semanas-produccion-toluca/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-choque-multiple-tultitlan",
+        "copy": "Choque múltiple cierra dos carriles del Circuito Exterior Mexiquense\n\nUn choque múltiple ocurrido en el kilómetro 11 del Circuito Exterior Mexiquense, dentro de Tultitlán, involucró dos camiones, dos automóviles y un tráiler. El impacto obligó a cerrar dos carriles en dirección a la autopista México-Querétaro y provocó complicaciones viales.\n\nCuerpos de emergencia acudieron para auxiliar a los ocupantes y valorar posibles lesiones. Las autoridades no habían informado el número de personas lesionadas ni el tiempo estimado para reabrir los carriles.\n\n#Tultitlan",
+        "fuente": "https://edomex.quadratin.com.mx/colapsa-circuito-exterior-mexiquense-por-choque-multiple-en-tultitlan/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "03-acuerdo-comercial-mexico-eu",
+        "copy": "México y EU se acercan a un acuerdo comercial\n\nEl representante comercial de Estados Unidos, Jamieson Greer, declaró que México y Estados Unidos están cerca de alcanzar un acuerdo comercial y que también existen avances con Canadá.\n\nLa negociación ocurre mientras ambos gobiernos revisan diferencias sobre aranceles y reglas de comercio. La declaración no incluye un calendario ni los términos de un eventual acuerdo.\n\n#Mexico",
+        "fuente": "https://www.elfinanciero.com.mx/economia/2026/12/16/mexico-y-eu-estan-cerca-de-un-acuerdo-comercial-declara-jamieson-greer/",
+        "tipo": "nacional"
+      }
+    ]
+  }
+}
