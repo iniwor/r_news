@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "titulo": "Cuautitlán Izcalli suspende obras en El Peral por falta de licencia",
+      "seccion": "Municipal",
+      "imagen": "https://i0.wp.com/adnoticias.mx/wp-content/uploads/2026/12/portada-web-2-de-marzo-3.pdf-2026-12-16T153759.951.jpg?fit=1920%2C1080&ssl=1",
+      "slug": "01-suspension-obras-el-peral"
+    },
+    {
+      "titulo": "Ecatepec instalará mesa con Fiscalía contra la extorsión",
+      "seccion": "Seguridad",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/ecatepec-refuerza-estrategia-contra-extorsion_20261216_160437_0000.jpg",
+      "slug": "02-ecatepec-mesa-fiscalia-extorsion"
+    },
+    {
+      "titulo": "Tlalnepantla acerca defensa legal federal a sus habitantes",
+      "seccion": "Justicia",
+      "imagen": "https://edomex.quadratin.com.mx/www/wp-content/uploads/2026/12/Abre-Tlalnepantla-oficina-de-la-Defensoria-Publica-en-el-Edomex-1-1160x700.jpeg",
+      "slug": "03-tlalnepantla-defensa-publica-federal"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-16",
+    "corte": "PM",
+    "noticias": [
+      {
+        "slug": "01-suspension-obras-el-peral",
+        "copy": "Cuautitlán Izcalli suspende obras en El Peral por falta de licencia\n\nEl Ayuntamiento colocó sellos de suspensión en las bodegas 12, 12 A y 14 del conjunto El Peral, luego de que los encargados no exhibieran una licencia de construcción vigente.\n\nLa medida detiene temporalmente los trabajos mientras se revisa el cumplimiento de la normatividad municipal. El reporte no precisa cuánto tiempo permanecerán suspendidas las obras.\n\n#CuautitlanIzcalli",
+        "fuente": "https://adnoticias.mx/cuautitlan-izcalli-suspende-obras-el-peral-licencia-construccion/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-ecatepec-mesa-fiscalia-extorsion",
+        "copy": "Ecatepec instalará mesa con Fiscalía contra la extorsión\n\nEl gobierno de Ecatepec anunció la instalación de una mesa de inteligencia con la Fiscalía estatal para combatir la extorsión y fortalecer la protección de las víctimas.\n\nLa presidenta municipal informó que el encuentro se realizará todos los martes. La mesa busca establecer protocolos de atención y seguimiento para quienes enfrenten este delito.\n\n#Ecatepec",
+        "fuente": "https://seunonoticias.mx/2026/12/16/ecatepec-refuerza-estrategia-contra-la-extorsion-instalara-mesa-de-inteligencia-con-fiscalia/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "03-tlalnepantla-defensa-publica-federal",
+        "copy": "Tlalnepantla acerca defensa legal federal a sus habitantes\n\nTlalnepantla abrió una oficina de la Defensoría Pública Federal para acercar representación legal gratuita a personas con asuntos del ámbito federal. La sede surgió de una carta de entendimiento entre el Ayuntamiento y el Instituto Federal de Defensoría Pública.\n\nLa oficina coordinará la atención con la Unidad de Justicia Cívica, el DIF, la Defensoría Municipal de Derechos Humanos y la Secretaría del Ayuntamiento. El objetivo es ofrecer orientación y defensa en procesos federales.\n\n#Tlalnepantla",
+        "fuente": "https://edomex.quadratin.com.mx/abre-tlalnepantla-oficina-de-la-defensoria-publica-en-el-edomex/",
+        "tipo": "municipal"
+      }
+    ]
+  }
+}
