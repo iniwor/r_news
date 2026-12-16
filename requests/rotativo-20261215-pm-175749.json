@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "titulo": "Detienen a tres presuntos asaltantes tras robo de 210 mil pesos en Toluca",
+      "seccion": "Seguridad",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/asalto-toluca-robo-210-mil-pesos-detenidos_20261215_134207_0000.jpg",
+      "slug": "01-toluca-detienen-tres-asaltantes"
+    },
+    {
+      "titulo": "Comunidades indígenas de Toluca piden participar en candidaturas",
+      "seccion": "Política",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/comunidades-indigenas-toluca-candidaturas-elecciones__20261215_170816_0000.jpg",
+      "slug": "02-toluca-comunidades-indigenas-candidaturas"
+    },
+    {
+      "titulo": "Nueve colonias de Tlalnepantla enfrentan falta de agua",
+      "seccion": "Sociedad",
+      "imagen": "https://lajornadaestadodemexico.com/resizer/UKTY4M03DIqWWFKnpVuNc6AVE4A=/1200x675/filters:format(webp)/https://wp.lajornada.prod.andes.news/wp-content/uploads/2026/12/colonias-de-tlalnepantla-sin-agua.png",
+      "slug": "03-tlalnepantla-falta-agua"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-15",
+    "corte": "PM",
+    "noticias": [
+      {
+        "slug": "01-toluca-detienen-tres-asaltantes",
+        "copy": "Detienen a tres presuntos asaltantes tras robo de 210 mil pesos en Toluca\n\nLa Policía Municipal de Toluca y la Policía Estatal detuvieron a tres hombres presuntamente relacionados con un asalto con violencia en la colonia El Seminario, donde un ciudadano fue despojado de 210 mil pesos y las llaves de un automóvil.\n\nTras una llamada al 911, el seguimiento mediante videovigilancia y el C5 llevó a las autoridades hasta la carretera México-Toluca, en Ocoyoacac. Los detenidos y el vehículo quedaron a disposición de la autoridad competente, que determinará su situación jurídica.\n\n#Toluca",
+        "fuente": "https://seunonoticias.mx/2026/12/15/detienen-a-tres-presuntos-asaltantes-tras-robo-de-210-mil-pesos-en-toluca/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-toluca-comunidades-indigenas-candidaturas",
+        "copy": "Comunidades indígenas de Toluca piden participar en candidaturas\n\nAutoridades indígenas de Toluca plantearon que las candidaturas para las próximas elecciones surjan de las asambleas comunitarias y que quienes aspiren a un cargo cuenten con el respaldo de los pueblos originarios.\n\nLa propuesta fue presentada durante una reunión en la Alameda Central, donde representantes de 25 pueblos del municipio expusieron su petición de participar en la definición de perfiles electorales.\n\n#Toluca",
+        "fuente": "https://seunonoticias.mx/2026/12/15/piden-comunidades-indigenas-de-toluca-participar-en-la-seleccion-de-candidaturas/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "03-tlalnepantla-falta-agua",
+        "copy": "Nueve colonias de Tlalnepantla enfrentan falta de agua\n\nNueve colonias de Tlalnepantla registraron suspensión y baja presión de agua potable durante los trabajos de instalación de una válvula de control en avenida Jesús Reyes Heroles.\n\nEl organismo municipal advirtió que la recuperación del servicio no sería inmediata, porque el agua debía recorrer varios kilómetros de tuberías. La suspensión estaba programada para este 15 de diciembre, de 07:00 a 15:00 horas.\n\n#Tlalnepantla",
+        "fuente": "https://lajornadaestadodemexico.com/colonias-de-tlalnepantla-sin-agua/",
+        "tipo": "municipal"
+      }
+    ]
+  }
+}
