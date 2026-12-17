@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "titulo": "Paco Vázquez respalda a Horacio Duarte ante rumores de salida",
+      "seccion": "Política",
+      "imagen": "https://i0.wp.com/mvrnoticias.com.mx/wp-content/uploads/2026/12/img_6836.jpg?fit=1191%2C670&ssl=1",
+      "slug": "01-paco-vazquez-respalda-horacio-duarte"
+    },
+    {
+      "titulo": "Stellantis posterga pagos a proveedores de sus plantas en Toluca",
+      "seccion": "Economía",
+      "imagen": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/E36IQZVMriuSmP-I7OWxpgqYykA=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/JBN5YU67C5E3TCKHNRLETLCQ5Y.jpeg",
+      "slug": "02-stellantis-posterga-pagos-proveedores-toluca"
+    },
+    {
+      "titulo": "Paola Gárate renuncia al PRI y acusa imposición de candidatura",
+      "seccion": "Política",
+      "imagen": "https://editorial.aristeguinoticias.com/wp-content/uploads/2026/12/paola-garate-mario-zamora-17122026.jpg",
+      "slug": "03-paola-garate-renuncia-pri"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-17",
+    "corte": "AM",
+    "noticias": [
+      {
+        "slug": "01-paco-vazquez-respalda-horacio-duarte",
+        "copy": "Paco Vázquez respalda a Horacio Duarte ante rumores de salida\n\nJosé Francisco Vázquez Rodríguez, presidente de la Junta de Coordinación Política del Congreso del Estado de México, respaldó a Horacio Duarte y descartó que el funcionario vaya a salir del gabinete de la gobernadora Delfina Gómez.\n\nLa declaración fue difundida durante la tarde del 16 de diciembre en Toluca, dentro de la discusión política sobre la continuidad del secretario general de Gobierno.\n\n#Toluca",
+        "fuente": "https://mvrnoticias.com.mx/2026/12/16/paco-vazquez-respalda-a-horacio-duarte-y-descarta-su-salida-del-gabinete-de-delfina-gomez/?utm_source=rss&utm_medium=rss&utm_campaign=paco-vazquez-respalda-a-horacio-duarte",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-stellantis-posterga-pagos-proveedores-toluca",
+        "copy": "Stellantis posterga pagos a proveedores de sus plantas en Toluca\n\nStellantis informó que aplazará hasta 2027 pagos a proveedores para preservar liquidez. La medida se relaciona con paros globales previstos para 2027 e incluye sus dos plantas ubicadas en Toluca y Saltillo.\n\nEl reporte no detalló el efecto específico que tendrá la decisión sobre los proveedores mexiquenses ni sobre la actividad del corredor industrial.\n\n#Toluca",
+        "fuente": "https://www.elfinanciero.com.mx/empresas/2026/12/17/stellantis-posterga-hasta-2027-pagos-a-proveedores-para-preservar-liquidez/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "03-paola-garate-renuncia-pri",
+        "copy": "Paola Gárate renuncia al PRI y acusa imposición de candidatura\n\nPaola Gárate renunció al PRI y acusó a la dirigencia nacional de imponer a Mario Zamora como candidato en Sinaloa. En una carta dirigida al Comité Nacional, afirmó que no tuvo condiciones de igualdad para competir por la candidatura.\n\nLa salida abre una nueva disputa interna en el partido rumbo a la definición de su representación estatal.\n\n#Mexico",
+        "fuente": "https://aristeguinoticias.com/1712/mexico/paola-garate-renuncia-al-pri-y-acusa-imposicion-de-mario-zamora-como-candidato-a-modo-en-sinaloa/",
+        "tipo": "nacional"
+      }
+    ]
+  }
+}
