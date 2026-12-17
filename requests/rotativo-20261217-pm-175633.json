@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "titulo": "Aseguran 200 kilos de pirotecnia ilegal en Toluca",
+      "seccion": "Seguridad",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/aseguran-200-kilos-pirotecnia-ilegal-toluca__20261217_144335_0000.jpg",
+      "slug": "01-aseguran-pirotecnia-toluca"
+    },
+    {
+      "titulo": "Reportan suministro temporal de gasolina en Valle de Toluca",
+      "seccion": "Economía",
+      "imagen": "https://i0.wp.com/adnoticias.mx/wp-content/uploads/2026/12/IMG_20261217_152625.jpg?fit=4096%2C3072&ssl=1",
+      "slug": "02-suministro-gasolina-valle-toluca"
+    },
+    {
+      "titulo": "Ecatepec activa alcoholímetro y operativo Moto Segura",
+      "seccion": "Movilidad",
+      "imagen": "https://planamayor.com.mx/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-12.37.03.jpeg",
+      "slug": "03-alcoholimetro-moto-segura-ecatepec"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-17",
+    "corte": "PM",
+    "noticias": [
+      {
+        "slug": "01-aseguran-pirotecnia-toluca",
+        "copy": "Aseguran 200 kilos de pirotecnia ilegal en Toluca\n\nAutoridades municipales aseguraron 200 kilogramos de pirotecnia ilegal en delegaciones de la zona sur de Toluca durante la segunda intervención del Operativo Marte, realizada el 17 de diciembre. El Ayuntamiento informó que el despliegue busca detectar y frenar la comercialización de estos productos durante las fiestas decembrinas.\n\nLa acción forma parte del operativo implementado para prevenir accidentes y reducir riesgos para la población. #Toluca",
+        "fuente": "https://seunonoticias.mx/2026/12/17/aseguran-200-kilos-de-pirotecnia-ilegal-en-toluca-durante-operativo-decembrino/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-suministro-gasolina-valle-toluca",
+        "copy": "Reportan suministro temporal de gasolina en Valle de Toluca\n\nTres estaciones de servicio registraron problemas temporales para surtir gasolina regular en el Valle de Toluca durante la tarde del 17 de diciembre. Las estaciones de Pemex consultadas reportaron operaciones normales, por lo que no se confirmó un desabasto general en la zona.\n\nEl reporte indica que la afectación fue puntual y que el suministro continuó en el resto de las estaciones revisadas. #Toluca",
+        "fuente": "https://adnoticias.mx/desabasto-de-combustible-edomex/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "03-alcoholimetro-moto-segura-ecatepec",
+        "copy": "Ecatepec activa alcoholímetro y operativo Moto Segura\n\nLa presidenta municipal Azucena Cisneros Coss puso en marcha los operativos Conduce sin Alcohol y Moto Segura en vía Morelos, en la zona de Tulpetlac, el 17 de diciembre. El despliegue reunió a Tránsito Municipal, Unidad Canina, Grupo de Operaciones Especiales, Policía municipal, Marina, Protección Civil, Juzgado Cívico, Consejería Jurídica y Derechos Humanos.\n\nDurante la intervención se aplicaron 60 pruebas de alcoholemia, todas negativas, y 13 conductores fueron infraccionados por faltas al Reglamento de Tránsito; sus unidades fueron remitidas al depósito vehicular. El operativo se realizará de forma aleatoria, principalmente los fines de semana, durante la temporada decembrina. #Ecatepec",
+        "fuente": "https://planamayor.com.mx/ecatepec-pone-en-operacion-alcoholimetro-en-estas-fiestas-decembrinas/",
+        "tipo": "municipal"
+      }
+    ]
+  }
+}
