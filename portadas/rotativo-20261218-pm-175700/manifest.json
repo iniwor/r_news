@@ -1,0 +1,64 @@
+{
+  "ok": true,
+  "solicitud": "rotativo-20261218-pm-175700",
+  "request_sha256": "7506ee29ad9db3ecc4dd2e6f863dec84984fa9605ec01bb96d347059ccdcacd3",
+  "plantilla": "https://iniwor.github.io/r_news/",
+  "ref": "main",
+  "total": 2,
+  "solicitadas": 3,
+  "parcial": true,
+  "generado": "2026-12-18T23:59:58.032Z",
+  "portadas": [
+    {
+      "titulo": "Toluca refuerza vigilancia bancaria ante nueve asaltos en 2026",
+      "seccion": "Seguridad",
+      "slug": "01-vigilancia-bancaria-toluca",
+      "archivo": "portadas/rotativo-20261218-pm-175700/01-vigilancia-bancaria-toluca.webp",
+      "archivo_png": "portadas/rotativo-20261218-pm-175700/01-vigilancia-bancaria-toluca.png",
+      "imagen_utilizada": "https://i0.wp.com/adnoticias.mx/wp-content/uploads/2026/12/bancos-seguridad-.png?fit=1200%2C675&ssl=1",
+      "alternativa_usada": false,
+      "intentos_imagen": 1,
+      "url_directa": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261218-pm-175700/01-vigilancia-bancaria-toluca.webp",
+      "url_webp": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261218-pm-175700/01-vigilancia-bancaria-toluca.webp",
+      "url_png": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261218-pm-175700/01-vigilancia-bancaria-toluca.png",
+      "url_pages": "https://iniwor.github.io/r_news/portadas/rotativo-20261218-pm-175700/01-vigilancia-bancaria-toluca.webp",
+      "width": 1080,
+      "height": 1350,
+      "formato": "webp",
+      "calidad": 90,
+      "bytes": 148506,
+      "bytes_png": 941538,
+      "ahorro_pct": 84,
+      "objetivo_700kb": true
+    },
+    {
+      "titulo": "Naucalpan despliega 200 elementos y 100 unidades por operativo navideño",
+      "seccion": "Seguridad",
+      "slug": "03-operativo-navideno-naucalpan",
+      "archivo": "portadas/rotativo-20261218-pm-175700/03-operativo-navideno-naucalpan.webp",
+      "archivo_png": "portadas/rotativo-20261218-pm-175700/03-operativo-navideno-naucalpan.png",
+      "imagen_utilizada": "https://cloudfront-us-east-1.images.arcpublishing.com/lacronicadehoy/R7QH77FSCBFD7M5Q7JW5YGQJU4.jpeg",
+      "alternativa_usada": false,
+      "intentos_imagen": 1,
+      "url_directa": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261218-pm-175700/03-operativo-navideno-naucalpan.webp",
+      "url_webp": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261218-pm-175700/03-operativo-navideno-naucalpan.webp",
+      "url_png": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261218-pm-175700/03-operativo-navideno-naucalpan.png",
+      "url_pages": "https://iniwor.github.io/r_news/portadas/rotativo-20261218-pm-175700/03-operativo-navideno-naucalpan.webp",
+      "width": 1080,
+      "height": 1350,
+      "formato": "webp",
+      "calidad": 90,
+      "bytes": 125364,
+      "bytes_png": 712127,
+      "ahorro_pct": 82,
+      "objetivo_700kb": true
+    }
+  ],
+  "errores": [
+    {
+      "slug": "02-protesta-docentes-uaemex-isr",
+      "titulo": "Docentes de UAEMex protestan por retención de ISR en aguinaldos",
+      "error": "No se pudo generar portada 02-protesta-docentes-uaemex-isr: agotadas 1 URL(s) verificadas. [{\"candidata\":1,\"intento\":1,\"error\":\"Fotografía no cargada: [{\\\"ok\\\":false,\\\"error\\\":\\\"No se pudo cargar la imagen.\\\"}]\"},{\"candidata\":1,\"intento\":2,\"error\":\"Fotografía no cargada: [{\\\"ok\\\":false,\\\"error\\\":\\\"No se pudo cargar la imagen.\\\"}]\"}]"
+    }
+  ]
+}
