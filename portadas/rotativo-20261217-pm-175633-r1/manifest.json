@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "solicitud": "rotativo-20261217-pm-175633-r1",
+  "request_sha256": "210338dcb16c6fd6e61e2780d6b57301ab131d5fe026aaab538321cd742a1f97",
+  "plantilla": "https://iniwor.github.io/r_news/",
+  "ref": "main",
+  "total": 1,
+  "solicitadas": 1,
+  "parcial": false,
+  "generado": "2026-12-18T00:02:44.733Z",
+  "portadas": [
+    {
+      "titulo": "Ecatepec activa alcoholímetro y operativo Moto Segura",
+      "seccion": "Movilidad",
+      "slug": "03-alcoholimetro-moto-segura-ecatepec",
+      "archivo": "portadas/rotativo-20261217-pm-175633-r1/03-alcoholimetro-moto-segura-ecatepec.webp",
+      "archivo_png": "portadas/rotativo-20261217-pm-175633-r1/03-alcoholimetro-moto-segura-ecatepec.png",
+      "imagen_utilizada": "https://planamayor.com.mx/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-12.37.03-1200x675.jpeg",
+      "alternativa_usada": false,
+      "intentos_imagen": 1,
+      "url_directa": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261217-pm-175633-r1/03-alcoholimetro-moto-segura-ecatepec.webp",
+      "url_webp": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261217-pm-175633-r1/03-alcoholimetro-moto-segura-ecatepec.webp",
+      "url_png": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261217-pm-175633-r1/03-alcoholimetro-moto-segura-ecatepec.png",
+      "url_pages": "https://iniwor.github.io/r_news/portadas/rotativo-20261217-pm-175633-r1/03-alcoholimetro-moto-segura-ecatepec.webp",
+      "width": 1080,
+      "height": 1350,
+      "formato": "webp",
+      "calidad": 90,
+      "bytes": 48228,
+      "bytes_png": 170598,
+      "ahorro_pct": 72,
+      "objetivo_700kb": true
+    }
+  ],
+  "errores": []
+}
