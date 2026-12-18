@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "titulo": "Ecatepec activa alcoholímetro por fiestas decembrinas",
+      "seccion": "Movilidad",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/alcoholimetro-ecatepec-diciembre-2026-multas_20261217_183818_0000.jpg",
+      "slug": "01-alcoholimetro-fiestas-ecatepec"
+    },
+    {
+      "titulo": "Dos cuentahabientes son baleados durante asaltos en Toluca",
+      "seccion": "Seguridad",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/asaltos-cuentahabientes-toluca-millon-pesos-1024x577.jpg",
+      "slug": "02-asaltos-cuentahabientes-toluca"
+    },
+    {
+      "titulo": "Banxico mantiene tasa en 6.25% y anticipa pausa prolongada",
+      "seccion": "Economía",
+      "imagen": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/1OrOCJHwY8zTuV7U0fIt4ckzxRc=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/U3HPNKGVMVCEZOPT4CHJPA5PSI.jpg",
+      "slug": "03-banxico-tasa-625-pausa-prolongada"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-18",
+    "corte": "AM",
+    "noticias": [
+      {
+        "slug": "01-alcoholimetro-fiestas-ecatepec",
+        "copy": "Ecatepec activa alcoholímetro por fiestas decembrinas\n\nLa presidenta municipal Azucena Cisneros Coss puso en marcha los operativos Conduce sin Alcohol y Moto Segura sobre la vía Morelos, en la zona de Tulpetlac, el 17 de diciembre. El despliegue busca prevenir accidentes viales y actos de violencia durante las fiestas decembrinas.\n\nLas multas por infringir las disposiciones pueden alcanzar los 7 mil pesos. #Ecatepec",
+        "fuente": "https://seunonoticias.mx/2026/12/17/ecatepec-activa-alcoholimetro-por-fiestas-decembrinas-multas-alcanzan-los-7-mil-pesos/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-asaltos-cuentahabientes-toluca",
+        "copy": "Dos cuentahabientes son baleados durante asaltos en Toluca\n\nEn tres días se registraron dos asaltos a cuentahabientes en Toluca, con dos hombres baleados y un monto robado superior a 1.5 millones de pesos. Los hechos ocurrieron durante la temporada de aguinaldos.\n\nLa información disponible reporta ambos casos como parte de una serie de robos contra personas que retiraron dinero, sin identificar públicamente a los presuntos responsables. #Toluca",
+        "fuente": "https://seunonoticias.mx/2026/12/17/balean-a-dos-cuentahabientes-en-toluca-y-les-roban-mas-de-1-5-millones-en-tres-dias/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "03-banxico-tasa-625-pausa-prolongada",
+        "copy": "Banxico mantiene tasa en 6.25% y anticipa pausa prolongada\n\nEl Banco de México mantuvo su tasa de interés en 6.25 por ciento y anticipó una pausa prolongada en el ciclo monetario. La decisión se tomó en la última reunión del año, en la que Jonathan Heath emitió un voto disidente.\n\nLa junta también elevó sus pronósticos de inflación para 2026 y 2027. El nivel de referencia mantiene sin cambios el costo base para créditos y ahorro en México. #Mexico",
+        "fuente": "https://www.elfinanciero.com.mx/economia/2026/12/18/banxico-ve-pausa-prolongada-en-tasas-de-interes-625-por-ciento-se-mantendra/",
+        "tipo": "nacional"
+      }
+    ]
+  }
+}
