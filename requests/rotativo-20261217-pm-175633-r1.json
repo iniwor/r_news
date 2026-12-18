@@ -1,0 +1,27 @@
+{
+  "items": [
+    {
+      "titulo": "Ecatepec activa alcoholímetro y operativo Moto Segura",
+      "seccion": "Movilidad",
+      "imagen": "https://planamayor.com.mx/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-12.37.03-1200x675.jpeg",
+      "imagenes_alternativas": [
+        "https://planamayor.com.mx/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-12.37.03.jpeg"
+      ],
+      "slug": "03-alcoholimetro-moto-segura-ecatepec"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-17",
+    "corte": "PM",
+    "noticias": [
+      {
+        "slug": "03-alcoholimetro-moto-segura-ecatepec",
+        "copy": "Ecatepec activa alcoholímetro y operativo Moto Segura\n\nLa presidenta municipal Azucena Cisneros Coss puso en marcha los operativos Conduce sin Alcohol y Moto Segura en vía Morelos, en la zona de Tulpetlac, el 17 de diciembre. El despliegue reunió a Tránsito Municipal, Unidad Canina, Grupo de Operaciones Especiales, Policía municipal, Marina, Protección Civil, Juzgado Cívico, Consejería Jurídica y Derechos Humanos.\n\nDurante la intervención se aplicaron 60 pruebas de alcoholemia, todas negativas, y 13 conductores fueron infraccionados por faltas al Reglamento de Tránsito; sus unidades fueron remitidas al depósito vehicular. El operativo se realizará de forma aleatoria, principalmente los fines de semana, durante la temporada decembrina. #Ecatepec",
+        "fuente": "https://planamayor.com.mx/ecatepec-pone-en-operacion-alcoholimetro-en-estas-fiestas-decembrinas/",
+        "tipo": "municipal"
+      }
+    ]
+  }
+}
