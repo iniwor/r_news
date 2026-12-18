@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "titulo": "Toluca refuerza vigilancia bancaria ante nueve asaltos en 2026",
+      "seccion": "Seguridad",
+      "imagen": "https://i0.wp.com/adnoticias.mx/wp-content/uploads/2026/12/bancos-seguridad-.png?fit=1200%2C675&ssl=1",
+      "slug": "01-vigilancia-bancaria-toluca"
+    },
+    {
+      "titulo": "Docentes de UAEMex protestan por retención de ISR en aguinaldos",
+      "seccion": "Sociedad",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/Protestan-docentes-de-la-UAEMex-contra-retencion-ISR-en-aguinaldos_20261218_130328_0000.jpg",
+      "slug": "02-protesta-docentes-uaemex-isr"
+    },
+    {
+      "titulo": "Naucalpan despliega 200 elementos y 100 unidades por operativo navideño",
+      "seccion": "Seguridad",
+      "imagen": "https://cloudfront-us-east-1.images.arcpublishing.com/lacronicadehoy/R7QH77FSCBFD7M5Q7JW5YGQJU4.jpeg",
+      "slug": "03-operativo-navideno-naucalpan"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-18",
+    "corte": "PM",
+    "noticias": [
+      {
+        "slug": "01-vigilancia-bancaria-toluca",
+        "copy": "Toluca refuerza vigilancia bancaria ante nueve asaltos en 2026\n\nEl Ayuntamiento intensificó los patrullajes, el monitoreo del C4 y la coordinación con instituciones financieras para prevenir asaltos a cuentahabientes. La estrategia se anunció el 18 de diciembre en Toluca.\n\nDurante 2026 se documentaron nueve robos a personas que retiraban dinero, con pérdidas cercanas a ocho millones de pesos. #Toluca",
+        "fuente": "https://adnoticias.mx/toluca-refuerza-vigilancia-bancaria-asaltos-cuentahabientes/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-protesta-docentes-uaemex-isr",
+        "copy": "Docentes de UAEMex protestan por retención de ISR en aguinaldos\n\nDocentes de la Universidad Autónoma del Estado de México protestaron frente al edificio de Rectoría, en el centro de Toluca, contra la retención del Impuesto Sobre la Renta en sus aguinaldos. Exigieron que la institución absorba el costo de esa contribución y acusaron un incumplimiento de la cláusula 43 de su contrato colectivo.\n\nLa movilización ocurrió el 18 de diciembre y plantea una disputa laboral con impacto en el ingreso de los trabajadores. #Toluca",
+        "fuente": "https://seunonoticias.mx/2026/12/18/protestan-docentes-de-la-uaemex-contra-retencion-de-isr-en-aguinaldos/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "03-operativo-navideno-naucalpan",
+        "copy": "Naucalpan despliega 200 elementos y 100 unidades por operativo navideño\n\nEl Gobierno de Naucalpan puso en marcha el Operativo Navideño 2026 el 18 de diciembre, con participación de la Guardia Municipal, la Guardia Nacional, la Policía Estatal y la Fiscalía General de Justicia del Estado de México. El dispositivo busca reforzar la vigilancia durante las compras y celebraciones decembrinas.\n\nLas autoridades informaron que desplegarán 200 elementos y 100 unidades en zonas comerciales, bancos, plazas, mercados y colonias prioritarias. También se incorporarán seis drones y áreas de prevención del delito, movilidad y policía vecinal. #Naucalpan",
+        "fuente": "https://lacronicadehoy-lacronicadehoy-prod.web.arc-cdn.net/metropoli/2026/12/18/arranca-naucalpan-operativo-navideno-para-reforzar-la-seguridad-durante-fiestas-decembrinas/",
+        "tipo": "municipal"
+      }
+    ]
+  }
+}
