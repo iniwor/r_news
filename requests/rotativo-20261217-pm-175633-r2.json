@@ -1,0 +1,27 @@
+{
+  "items": [
+    {
+      "titulo": "Retiran media tonelada de llantas de canal en Izcalli",
+      "seccion": "Medio ambiente",
+      "imagen": "https://edomex.quadratin.com.mx/www/wp-content/uploads/2026/12/Retiran-llantas-del-canal-que-abastece-a-la-Laguna-de-Axotlan-1.jpeg",
+      "imagenes_alternativas": [
+        "https://edomex.quadratin.com.mx/www/wp-content/uploads/2026/12/Retiran-llantas-del-canal-que-abastece-a-la-Laguna-de-Axotlan-2.jpeg"
+      ],
+      "slug": "03-llantas-canal-axotlan-izcalli"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-17",
+    "corte": "PM",
+    "noticias": [
+      {
+        "slug": "03-llantas-canal-axotlan-izcalli",
+        "copy": "Retiran media tonelada de llantas de canal en Izcalli\n\nAutoridades y usuarios del sistema de riego realizaron el 17 de diciembre una jornada de limpieza en el canal que abastece a la Laguna de Axotlán, en Cuautitlán Izcalli. La intervención buscó retirar residuos y mejorar las condiciones del cuerpo de agua.\n\nDurante los trabajos se recolectó media tonelada de llantas y se retiraron 12 metros cúbicos de azolve. La jornada se realizó con la Contraloría del Agua del Pueblo de Axotlán y usuarios del Distrito de Riego 073. #CuautitlanIzcalli",
+        "fuente": "https://edomex.quadratin.com.mx/retiran-llantas-del-canal-que-abastece-a-la-laguna-de-axotlan/",
+        "tipo": "municipal"
+      }
+    ]
+  }
+}
