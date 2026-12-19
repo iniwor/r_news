@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "titulo": "Toluca ofrece acompañamiento policial gratuito a cuentahabientes",
+      "seccion": "Seguridad",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/Toluca-refuerza-vigilancia-en-bancos-y-ofrece-acompanamiento-policial-gratu_20261218_184046_0000.jpg",
+      "slug": "01-acompanamiento-policial-bancos-toluca"
+    },
+    {
+      "titulo": "Ecatepec proyecta 900 millones de pesos para obra pública en 2027",
+      "seccion": "Municipal",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/Ecatepec-destinara-mas-de-900-millones-de-pesos-a-obra-publica-en-2027_20261218_211502_0000.jpg",
+      "slug": "02-presupuesto-obra-publica-ecatepec"
+    },
+    {
+      "titulo": "Diputados aplazan hasta enero reglas para sucesión en la Corte",
+      "seccion": "Justicia",
+      "imagen": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/wW3mgTDnj2O1wa9TD4x3syNirlg=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/45XF6YAJ7NFOFBEOO66GFDAI6I.jpeg",
+      "slug": "03-reglas-sucesion-corte-enero"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-19",
+    "corte": "AM",
+    "noticias": [
+      {
+        "slug": "01-acompanamiento-policial-bancos-toluca",
+        "copy": "Toluca ofrece acompañamiento policial gratuito a cuentahabientes\n\nEl Ayuntamiento de Toluca reforzó la vigilancia en sucursales bancarias y corredores financieros mediante el Operativo Barón Rojo. La Dirección General de Seguridad y Protección informó el 18 de diciembre que también ofrece acompañamiento policial gratuito a personas que retiren dinero.\n\nLa estrategia busca prevenir delitos y proteger el patrimonio durante la temporada decembrina. #Toluca",
+        "fuente": "https://seunonoticias.mx/2026/12/18/toluca-refuerza-vigilancia-en-bancos-y-ofrece-acompanamiento-policial-gratuito/",
+        "tipo": "ámbito municipal"
+      },
+      {
+        "slug": "02-presupuesto-obra-publica-ecatepec",
+        "copy": "Ecatepec proyecta 900 millones de pesos para obra pública en 2027\n\nEl Cabildo de Ecatepec aprobó por unanimidad el Proyecto de Presupuesto de Ingresos y Egresos 2027, por 7 mil 137 millones 348 mil 307 pesos. De ese monto, 900 millones 861 mil 442 pesos se destinarán al Programa Anual de Obra Pública, que representa un incremento de 65.4% respecto de 2024. #Ecatepec",
+        "fuente": "https://seunonoticias.mx/2026/12/18/ecatepec-destinara-mas-de-900-millones-de-pesos-a-obra-publica-en-2027/",
+        "tipo": "ámbito municipal"
+      },
+      {
+        "slug": "03-reglas-sucesion-corte-enero",
+        "copy": "Diputados aplazan hasta enero reglas para sucesión en la Corte\n\nRicardo Monreal informó el 18 de diciembre que la Cámara de Diputados aplazó hasta enero la revisión de las reglas para elegir a quien encabezará la Suprema Corte de Justicia de la Nación.\n\nLa decisión deja pendiente el procedimiento de sucesión de la presidencia del máximo tribunal. #Mexico",
+        "fuente": "https://www.elfinanciero.com.mx/nacional/2026/12/18/hugo-aguilar-seguira-al-frente-de-la-corte-monreal-deja-para-enero-la-revision-de-las-reglas-de-sucesion/",
+        "tipo": "ámbito nacional"
+      }
+    ]
+  }
+}
