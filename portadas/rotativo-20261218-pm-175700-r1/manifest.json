@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "solicitud": "rotativo-20261218-pm-175700-r1",
+  "request_sha256": "206631e5ba4136a0cbebfdb6f648af951e45ad15472d0bba1e2b33481b18a09b",
+  "plantilla": "https://iniwor.github.io/r_news/",
+  "ref": "main",
+  "total": 1,
+  "solicitadas": 1,
+  "parcial": false,
+  "generado": "2026-12-19T00:01:52.664Z",
+  "portadas": [
+    {
+      "titulo": "Docentes de UAEMex protestan por retención de ISR en aguinaldos",
+      "seccion": "Sociedad",
+      "slug": "02-protesta-docentes-uaemex-isr",
+      "archivo": "portadas/rotativo-20261218-pm-175700-r1/02-protesta-docentes-uaemex-isr.webp",
+      "archivo_png": "portadas/rotativo-20261218-pm-175700-r1/02-protesta-docentes-uaemex-isr.png",
+      "imagen_utilizada": "https://i0.wp.com/seunonoticias.mx/wp-content/uploads/2026/12/Protestan-docentes-de-la-UAEMex-contra-retencion-de-ISR-en-aguinaldos_20261218_130341_0000.jpg?fit=1278%2C720&ssl=1",
+      "alternativa_usada": false,
+      "intentos_imagen": 1,
+      "url_directa": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261218-pm-175700-r1/02-protesta-docentes-uaemex-isr.webp",
+      "url_webp": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261218-pm-175700-r1/02-protesta-docentes-uaemex-isr.webp",
+      "url_png": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261218-pm-175700-r1/02-protesta-docentes-uaemex-isr.png",
+      "url_pages": "https://iniwor.github.io/r_news/portadas/rotativo-20261218-pm-175700-r1/02-protesta-docentes-uaemex-isr.webp",
+      "width": 1080,
+      "height": 1350,
+      "formato": "webp",
+      "calidad": 90,
+      "bytes": 126150,
+      "bytes_png": 745311,
+      "ahorro_pct": 83,
+      "objetivo_700kb": true
+    }
+  ],
+  "errores": []
+}
