@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "titulo": "Docentes de UAEMex protestan por retención de ISR en aguinaldos",
+      "seccion": "Sociedad",
+      "imagen": "https://i0.wp.com/seunonoticias.mx/wp-content/uploads/2026/12/Protestan-docentes-de-la-UAEMex-contra-retencion-de-ISR-en-aguinaldos_20261218_130341_0000.jpg?fit=1278%2C720&ssl=1",
+      "slug": "02-protesta-docentes-uaemex-isr"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-18",
+    "corte": "PM",
+    "noticias": [
+      {
+        "slug": "02-protesta-docentes-uaemex-isr",
+        "copy": "Docentes de UAEMex protestan por retención de ISR en aguinaldos\n\nDocentes de la Universidad Autónoma del Estado de México protestaron frente al edificio de Rectoría, en el centro de Toluca, contra la retención del Impuesto Sobre la Renta en sus aguinaldos. Exigieron que la institución absorba el costo de esa contribución y acusaron un incumplimiento de la cláusula 43 de su contrato colectivo.\n\nLa movilización ocurrió el 18 de diciembre y plantea una disputa laboral con impacto en el ingreso de los trabajadores. #Toluca",
+        "fuente": "https://seunonoticias.mx/2026/12/18/protestan-docentes-de-la-uaemex-contra-retencion-de-isr-en-aguinaldos/",
+        "tipo": "ámbito municipal"
+      }
+    ]
+  }
+}
