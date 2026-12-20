@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "titulo": "Marina encabeza retiro de 71 cámaras irregulares en Ecatepec",
+      "seccion": "Seguridad",
+      "imagen": "https://mexiquense.app/uploads/15_20261218154821_7729/WhatsApp_Image_2026-12-18_at_09.07.00.jpeg",
+      "slug": "01-retiro-camaras-irregulares-ecatepec"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-19",
+    "corte": "PM",
+    "noticias": [
+      {
+        "slug": "01-retiro-camaras-irregulares-ecatepec",
+        "copy": "Marina encabeza retiro de 71 cámaras irregulares en Ecatepec\n\nFuerzas federales, estatales y municipales localizaron y desmantelaron 71 dispositivos de videovigilancia instalados de forma irregular en Ecatepec durante acciones realizadas este sábado 19 de diciembre.\n\nLa intervención fue encabezada por la Marina, con participación de autoridades de los tres niveles de gobierno. Los equipos quedaron a disposición de la autoridad correspondiente para las investigaciones.\n\n#Ecatepec",
+        "fuente": "https://mexiquensedigital.com/noticias/marina-encabeza-retiro-de-71-camaras-irregulares-en-ecatepec/15_20261218154821_7729",
+        "tipo": "ámbito municipal"
+      }
+    ]
+  }
+}
