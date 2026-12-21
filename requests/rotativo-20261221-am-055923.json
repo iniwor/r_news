@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "titulo": "Detienen a joven por presunta agresión contra su padre en Ecatepec",
+      "seccion": "Seguridad",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/Detienen-a-joven-por-presuntamente-golpear-a-su-padre-de-66-anos-en-Ecatepe_20261220_182733_0000.jpg",
+      "slug": "01-agresion-familiar-ecatepec"
+    },
+    {
+      "titulo": "Diego Alonso es anunciado como nuevo técnico del Toluca",
+      "seccion": "Deportes",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/Diego-Alonso-es-nuevo-director-tecnico-del-Toluca-los-Diablos-anuncian-su-_20261220_181554_0000.jpg",
+      "slug": "02-diego-alonso-nuevo-tecnico-toluca"
+    },
+    {
+      "titulo": "PRI, PAN y MC chocan por caso Samuel García",
+      "seccion": "Política",
+      "imagen": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/txOWMiJZbizK0IhOIXeQWP3Rg0M=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/D2SYHZAYMBFSRLO3XKOY7MGYKE.jpeg",
+      "slug": "03-oposicion-choca-caso-samuel-garcia"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-21",
+    "corte": "AM",
+    "noticias": [
+      {
+        "slug": "01-agresion-familiar-ecatepec",
+        "copy": "Detienen a joven por presunta agresión contra su padre en Ecatepec\n\nUn hombre de 26 años fue detenido por policías municipales de Ecatepec, luego de ser señalado por presuntamente golpear con un palo de escoba a su padre de 66 años en la colonia Izcalli Ecatepec.\n\nVecinos alertaron a las autoridades por una alteración del orden. El adulto mayor presentó lesiones en la cadera y la espinilla.\n\n#Ecatepec",
+        "fuente": "https://seunonoticias.mx/2026/12/20/detienen-a-joven-por-presuntamente-golpear-a-su-padre-de-66-anos-en-ecatepec/",
+        "tipo": "ámbito municipal"
+      },
+      {
+        "slug": "02-diego-alonso-nuevo-tecnico-toluca",
+        "copy": "Diego Alonso es anunciado como nuevo técnico del Toluca\n\nEl Toluca anunció al uruguayo Diego Alonso como su nuevo director técnico. El estratega llega con experiencia internacional y títulos en el futbol mexicano, además de trayectoria en equipos de México, Sudamérica, Estados Unidos y Europa.\n\n#Toluca",
+        "fuente": "https://seunonoticias.mx/2026/12/20/diego-alonso-es-nuevo-director-tecnico-del-toluca-los-diablos-anuncian-su-llegada/",
+        "tipo": "ámbito municipal"
+      },
+      {
+        "slug": "03-oposicion-choca-caso-samuel-garcia",
+        "copy": "PRI, PAN y MC chocan por caso Samuel García\n\nRicardo Monreal advirtió que el caso de Samuel García exhibe divisiones entre PRI, PAN y MC, en lugar de una alianza opositora contra Morena.\n\nEl legislador se refirió a investigaciones por presuntas irregularidades financieras relacionadas con el gobernador de Nuevo León y pidió que continúen con respeto a la presunción de inocencia y al debido proceso.\n\n#Mexico",
+        "fuente": "https://www.elfinanciero.com.mx/nacional/2026/12/20/pri-pan-y-mc-chocan-por-caso-samuel-garcia-hay-una-lucha-fratricida-advierte-monreal/",
+        "tipo": "ámbito nacional"
+      }
+    ]
+  }
+}
