@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "titulo": "Síndico de Toluca impugnará fallo por presunta violencia vicaria",
+      "seccion": "Política",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/sindico-toluca-violencia-vicaria-impugnacion.jpg",
+      "slug": "01-sindico-toluca-impugnara-fallo"
+    },
+    {
+      "titulo": "Pemex inhabilita toma clandestina en Ecatepec",
+      "seccion": "Seguridad",
+      "imagen": "https://i0.wp.com/adnoticias.mx/wp-content/uploads/2026/12/portada-web-2-de-marzo-3.pdf-1.png?fit=1920%2C1080&ssl=1",
+      "slug": "02-pemex-toma-clandestina-ecatepec"
+    },
+    {
+      "titulo": "Pemex admite retrasos en abasto de gasolina, niega escasez",
+      "seccion": "Economía",
+      "imagen": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Di9W3zgG_Micj6ZLWrstCeIzpoQ=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/WTP7T637M5BKBMD4EB6SQQZFEI.jpg",
+      "slug": "03-pemex-retrasos-abasto-gasolina"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-22",
+    "corte": "AM",
+    "noticias": [
+      {
+        "slug": "01-sindico-toluca-impugnara-fallo",
+        "copy": "Síndico de Toluca impugnará fallo por presunta violencia vicaria\n\nJaime Amado López Gómez, segundo síndico de Toluca e integrante del PAN, anunció que impugnará una resolución judicial relacionada con un caso de presunta violencia vicaria.\n\nEl funcionario sostuvo que el procedimiento legal aún no concluye. La resolución fue emitida por un juzgado familiar de Metepec y el caso continuará por las vías legales correspondientes.\n\n#Toluca",
+        "fuente": "https://seunonoticias.mx/2026/12/21/jaime-lopez-sindico-de-toluca-impugnara-fallo-por-presunta-violencia-vicaria/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-pemex-toma-clandestina-ecatepec",
+        "copy": "Pemex inhabilita toma clandestina en Ecatepec\n\nPetróleos Mexicanos localizó e inhabilitó una conexión ilegal en un ducto ubicado en Santa María Chiconautla, en Ecatepec, durante una intervención reportada dentro de la zona.\n\nLa toma clandestina quedó bajo resguardo para las diligencias correspondientes. El hecho se relaciona con una afectación a la infraestructura de transporte de hidrocarburos y no implica atribuir responsabilidades sin resolución de autoridad.\n\n#Ecatepec",
+        "fuente": "https://adnoticias.mx/pemex-inhabilita-toma-clandestina-de-hidrocarburo-en-ecatepec/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "03-pemex-retrasos-abasto-gasolina",
+        "copy": "Pemex admite retrasos en abasto de gasolina, niega escasez\n\nPetróleos Mexicanos descartó que exista una escasez generalizada de gasolina en el país, pero reconoció retrasos en la distribución de algunos productos.\n\nEmpresarios gasolineros han señalado problemas de abasto en distintas zonas. La empresa informó que trabaja para normalizar las entregas y mantener el suministro.\n\n#Mexico",
+        "fuente": "https://www.elfinanciero.com.mx/economia/2026/12/22/dale-mas-gasolinasi-la-encuentras-pemex-descarta-escasez-de-combustible-pero-admite-retrasos/",
+        "tipo": "nacional"
+      }
+    ]
+  }
+}
