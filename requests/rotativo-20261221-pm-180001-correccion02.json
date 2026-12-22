@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "titulo": "Alcalde cuestiona a regidora del PAN por intermediar para proveedor",
+      "seccion": "Política",
+      "imagen": "https://i0.wp.com/adnoticias.mx/wp-content/uploads/2026/12/daniel-serrano-cabildo.jpg?fit=1200%2C675&ssl=1",
+      "slug": "02-alcalde-cuestiona-regidora-izcalli-v2"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-21",
+    "corte": "PM",
+    "noticias": [
+      {
+        "slug": "02-alcalde-cuestiona-regidora-izcalli-v2",
+        "copy": "Alcalde cuestiona a regidora del PAN por intermediar para proveedor\n\nEl presidente municipal de Cuautitlán Izcalli, Daniel Serrano Palacios, acusó públicamente a una regidora del PAN de intermediar entre un proveedor de servicios y el gobierno municipal.\n\nEl alcalde dijo que se retiraría de la vida pública si se demuestra que su señalamiento es falso y emplazó a la regidora a hacer lo propio en caso contrario. No reveló la identidad de la funcionaria ni del proveedor, y hasta ahora no se ha difundido documentación que sustente la acusación ni una respuesta de la regidora.\n\n#CuautitlanIzcalli",
+        "fuente": "https://adnoticias.mx/daniel-serrano-acusa-regidora-pan-izcalli/",
+        "tipo": "municipal"
+      }
+    ]
+  }
+}
