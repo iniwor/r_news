@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "titulo": "Resguardan toma clandestina de hidrocarburo en Ecatepec",
+      "seccion": "Seguridad",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/Resguardan-toma-clandestina-de-hidrocarburo-en-Ecatepec-_20261221_135512_0000.jpg",
+      "slug": "01-toma-clandestina-hidrocarburo-ecatepec"
+    },
+    {
+      "titulo": "Cuestiona alcalde a regidora del PAN por hacer de intermediaria de un proveedor",
+      "seccion": "Política",
+      "imagen": "https://i0.wp.com/adnoticias.mx/wp-content/uploads/2026/12/daniel-serrano-cabildo.jpg?fit=1200%2C675&ssl=1",
+      "slug": "02-alcalde-cuestiona-regidora-izcalli"
+    },
+    {
+      "titulo": "Morena perfila a cinco alcaldes del Edomex para reelección",
+      "seccion": "Política",
+      "imagen": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Fhubng1d1BHBVIqZWLgmbT4dCT4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/W2K2SM4ETBENVJHKAOJACMRYMU.png",
+      "slug": "03-morena-perfila-alcaldes-edomex"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-21",
+    "corte": "PM",
+    "noticias": [
+      {
+        "slug": "01-toma-clandestina-hidrocarburo-ecatepec",
+        "copy": "Resguardan toma clandestina de hidrocarburo en Ecatepec\n\nElementos de la Guardia Nacional y de la Policía Estatal mantienen presencia en un inmueble de la colonia Santa María Chiconautla, en Ecatepec, donde fue identificada una conexión irregular a instalaciones de transporte de hidrocarburo.\n\nEl sitio se ubica en la calle Cerrada Palma, en el cruce con Circuito Cuauhtémoc. Las autoridades mantienen el resguardo mientras se realizan las diligencias correspondientes.\n\n#Ecatepec",
+        "fuente": "https://seunonoticias.mx/2026/12/21/resguardan-toma-clandestina-de-hidrocarburo-en-ecatepec/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-alcalde-cuestiona-regidora-izcalli",
+        "copy": "Cuestiona alcalde a regidora del PAN por hacer de intermediaria de un proveedor\n\nEl presidente municipal de Cuautitlán Izcalli, Daniel Serrano Palacios, acusó públicamente a una regidora del PAN de intermediar entre un proveedor de servicios y el gobierno municipal.\n\nEl alcalde dijo que se retiraría de la vida pública si se demuestra que su señalamiento es falso y emplazó a la regidora a hacer lo propio en caso contrario. No reveló la identidad de la funcionaria ni del proveedor, y hasta ahora no se ha difundido documentación que sustente la acusación ni una respuesta de la regidora.\n\n#CuautitlanIzcalli",
+        "fuente": "https://adnoticias.mx/daniel-serrano-acusa-regidora-pan-izcalli/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "03-morena-perfila-alcaldes-edomex",
+        "copy": "Morena perfila a cinco alcaldes del Edomex para reelección\n\nMorena dio a conocer los resultados de sus encuestas para seleccionar coordinaciones municipales rumbo a las elecciones de 2027 en el Estado de México.\n\nLos perfiles anunciados corresponden a Tlalnepantla, Cuautitlán Izcalli, Ecatepec, Naucalpan y Chicoloapan. El partido prevé informar en los próximos días más resultados de su proceso interno para alcaldías y diputaciones.\n\n#Naucalpan",
+        "fuente": "https://www.elfinanciero.com.mx/estados/2026/12/21/morena-perfila-a-cinco-alcaldes-para-la-reeleccion-en-edomex-quienes-son-y-que-municipios-gobiernan/",
+        "tipo": "municipal"
+      }
+    ]
+  }
+}
