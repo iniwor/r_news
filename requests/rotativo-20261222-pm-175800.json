@@ -1,0 +1,36 @@
+{
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-22",
+    "corte": "PM",
+    "noticias": [
+      {
+        "slug": "01-toluca-289-basura",
+        "copy": "Toluca remite a 289 personas por tirar o quemar basura\n\nDurante 2026, 289 personas fueron remitidas al Juzgado Cívico de Toluca por tirar o quemar basura en espacios públicos, informó la Dirección General de Seguridad y Protección municipal.\n\nLa autoridad señaló que las intervenciones se realizaron en distintos puntos de la ciudad. Los casos se sustentan en la Ley de Justicia Cívica del Estado de México.\n\n#Toluca",
+        "fuente": "https://seunonoticias.mx/2026/12/22/toluca-remite-a-289-personas-al-juzgado-civico-por-tirar-o-quemar-basura/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-amparo-fofo-marquez",
+        "copy": "Amparo reduce condena de Fofo Márquez; seguirá en prisión\n\nEl Segundo Tribunal Colegiado en Materia Penal del Segundo Circuito concedió un amparo que ordena corregir la duración de la sentencia impuesta a Rodolfo Márquez por feminicidio en grado de tentativa, derivado de una agresión ocurrida en Naucalpan.\n\nLa resolución federal no elimina la responsabilidad penal ni modifica el delito. El tribunal deberá formalizar el nuevo cálculo; la fecha estimada de liberación pasaría de octubre de 2041 a agosto de 2037.\n\n#Naucalpan",
+        "fuente": "https://seunonoticias.mx/2026/12/22/reducen-condena-a-fofo-marquez-tras-obtener-un-amparo/",
+        "tipo": "municipal"
+      }
+    ]
+  },
+  "items": [
+    {
+      "titulo": "Toluca remite a 289 personas por tirar o quemar basura",
+      "seccion": "Municipal",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/Toluca-remite-a-289-personas-al-Juzgado-Civico-por-tirar-o-quemar-basura_20261222_122521_0000.jpg",
+      "slug": "01-toluca-289-basura"
+    },
+    {
+      "titulo": "Amparo reduce condena de Fofo Márquez; seguirá en prisión",
+      "seccion": "Justicia",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/Reducen-condena-a-‘Fofo-Marquez-tras-obtener-un-amparo_20261222_163039_0000.jpg",
+      "slug": "02-amparo-fofo-marquez"
+    }
+  ]
+}
