@@ -1,0 +1,36 @@
+{
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-23",
+    "corte": "AM",
+    "noticias": [
+      {
+        "slug": "01-toluca-precios-navidad",
+        "copy": "Navidad encarece bacalao, romeritos y ponche en Toluca\n\nLos precios de ingredientes para preparar bacalao, romeritos y ponche presentan diferencias en los mercados Juárez y 16 de Toluca durante las compras navideñas.\n\nComerciantes reportaron menos ventas y compras en menores cantidades durante la temporada decembrina. La variación impacta el gasto de las familias.\n\n#Toluca",
+        "fuente": "https://adnoticias.mx/bacalao-romeritos-y-ponche-encarecen-la-navidad-en-toluca/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-antimonopolio-viva-volaris",
+        "copy": "Antimonopolio condiciona fusión de Viva Aerobus y Volaris\n\nLa Comisión Nacional Antimonopolio condicionó la integración de Viva Aerobus y Volaris para reducir riesgos de aumentos de precios y menor oferta de vuelos nacionales.\n\nLas aerolíneas deberán mantener rutas nacionales y un mínimo de vuelos semanales mientras no se incorpore un competidor. La operación podría concretarse a principios de 2027, sujeta a las aprobaciones correspondientes.\n\n#Mexico",
+        "fuente": "https://www.elfinanciero.com.mx/empresas/2026/12/23/comision-nacional-autimonopolio-condiciona-fusion-de-viva-y-volaris-que-requisitos-puso-a-las-aerolineas/",
+        "tipo": "nacional"
+      }
+    ]
+  },
+  "items": [
+    {
+      "titulo": "Navidad encarece bacalao, romeritos y ponche en Toluca",
+      "seccion": "Economía",
+      "imagen": "https://i0.wp.com/adnoticias.mx/wp-content/uploads/2026/12/portada-web-2-de-marzo-3.pdf-2026-12-22T213618.304.jpg?fit=1920%2C1080&amp;ssl=1",
+      "slug": "01-toluca-precios-navidad"
+    },
+    {
+      "titulo": "Antimonopolio condiciona fusión de Viva Aerobus y Volaris",
+      "seccion": "Economía",
+      "imagen": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/nFG8AxmzUrtHetIIcW-Su2Kiyt4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/76TF6WJDFFGHBFUIHZT3VCPJSQ.jpg",
+      "slug": "02-antimonopolio-viva-volaris"
+    }
+  ]
+}
