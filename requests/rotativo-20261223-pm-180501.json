@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "titulo": "Muere hombre de 95 años tras incendio en vivienda de Toluca",
+      "seccion": "Seguridad",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/Localizan-sin-vida-a-abuelito-tras-incendio-en-vivienda-de-Toluca_20261223_120914_0000.jpg",
+      "slug": "01-incendio-vivienda-toluca"
+    },
+    {
+      "titulo": "Puente La Mexiquense conectará Ecatepec con Tecámac en 2027",
+      "seccion": "Movilidad",
+      "imagen": "https://i0.wp.com/adnoticias.mx/wp-content/uploads/2026/12/puente-la-mexiquense.png?fit=1200%2C675&amp;ssl=1",
+      "slug": "02-puente-mexiquense-ecatepec"
+    },
+    {
+      "titulo": "Detienen en Tlalnepantla a presunto abusador sexual",
+      "seccion": "Seguridad",
+      "imagen": "https://edomex.quadratin.com.mx/www/wp-content/uploads/2026/12/Capturan-en-Tlalnepantla-a-presunto-abusador-sexual-1-e1798048623419.jpeg",
+      "slug": "03-detencion-tlalnepantla"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-23",
+    "corte": "PM",
+    "noticias": [
+      {
+        "slug": "01-incendio-vivienda-toluca",
+        "copy": "Muere hombre de 95 años tras incendio en vivienda de Toluca\n\nUn hombre de 95 años murió este miércoles durante un incendio registrado en una vivienda de la delegación San Miguel Totoltepec, al norte de Toluca. Paramédicos de Protección Civil municipal confirmaron el fallecimiento durante la atención de la emergencia.\n\nLas autoridades no reportaron en el lugar a otras personas afectadas. Las causas del incendio y los daños materiales permanecen bajo revisión.\n\n#Toluca",
+        "fuente": "https://seunonoticias.mx/2026/12/23/localizan-sin-vida-a-abuelito-tras-incendio-en-vivienda-de-toluca/",
+        "tipo": "Toluca"
+      },
+      {
+        "slug": "02-puente-mexiquense-ecatepec",
+        "copy": "Puente La Mexiquense conectará Ecatepec con Tecámac en 2027\n\nEl proyecto del Puente La Mexiquense, de 523 metros de longitud, conectará a Tecámac y Ecatepec y se prevé que esté listo en 2027. La obra busca agilizar el tránsito de más de 15 mil vehículos diarios y mejorar la conexión entre cinco municipios y el Aeropuerto Internacional Felipe Ángeles.\n\nEl desarrollo forma parte de las obras de movilidad previstas para la zona metropolitana. La fecha de conclusión anunciada queda sujeta al avance de los trabajos.\n\n#Ecatepec",
+        "fuente": "https://adnoticias.mx/puente-mexiquense-tecamac-ecatepec-marzo-2027/",
+        "tipo": "Ecatepec"
+      },
+      {
+        "slug": "03-detencion-tlalnepantla",
+        "copy": "Detienen en Tlalnepantla a presunto abusador sexual\n\nPolicías municipales detuvieron en Tlalnepantla a un hombre señalado por una mujer de 21 años, quien denunció un presunto intento de abuso sexual en una plaza comercial. La detención ocurrió después de que la acompañante de la denunciante pidió ayuda a los uniformados.\n\nSeguridad Pública informó que el detenido fue trasladado y puesto a disposición del Ministerio Público de la Fiscalía mexiquense, autoridad que determinará su situación jurídica. La mujer fue valorada y no reportó lesiones graves.\n\n#Tlalnepantla",
+        "fuente": "https://edomex.quadratin.com.mx/capturan-en-tlalnepantla-a-presunto-abusador-sexual/",
+        "tipo": "Tlalnepantla"
+      }
+    ]
+  }
+}
