@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "solicitud": "rotativo-20261224-pm-180025",
+  "request_sha256": "0b7e4b897655e569f716428a704386436c38675e13343338e707d6d6e69a605a",
+  "plantilla": "https://iniwor.github.io/r_news/",
+  "ref": "main",
+  "total": 1,
+  "solicitadas": 1,
+  "parcial": false,
+  "generado": "2026-12-25T00:04:14.304Z",
+  "portadas": [
+    {
+      "titulo": "Edomex evita pago de 4.8 millones de pesos a extorsionadores",
+      "seccion": "Seguridad",
+      "slug": "01-edomex-evita-pago-extorsionadores",
+      "archivo": "portadas/rotativo-20261224-pm-180025/01-edomex-evita-pago-extorsionadores.webp",
+      "archivo_png": "portadas/rotativo-20261224-pm-180025/01-edomex-evita-pago-extorsionadores.png",
+      "imagen_utilizada": "https://mexiquense.app/uploads/15_20261224204958_35405/WhatsApp_Image_2026-12-24_at_13.36.35.jpeg",
+      "alternativa_usada": false,
+      "intentos_imagen": 1,
+      "url_directa": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261224-pm-180025/01-edomex-evita-pago-extorsionadores.webp",
+      "url_webp": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261224-pm-180025/01-edomex-evita-pago-extorsionadores.webp",
+      "url_png": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261224-pm-180025/01-edomex-evita-pago-extorsionadores.png",
+      "url_pages": "https://iniwor.github.io/r_news/portadas/rotativo-20261224-pm-180025/01-edomex-evita-pago-extorsionadores.webp",
+      "width": 1080,
+      "height": 1350,
+      "formato": "webp",
+      "calidad": 90,
+      "bytes": 83248,
+      "bytes_png": 666685,
+      "ahorro_pct": 88,
+      "objetivo_700kb": true
+    }
+  ],
+  "errores": []
+}
