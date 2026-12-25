@@ -1,0 +1,64 @@
+{
+  "ok": true,
+  "solicitud": "rotativo-20261225-am-060455",
+  "request_sha256": "97a3e61d6145082dcb9b0eeb304ac5dddba1be6ac8ae84f67740f96b8bd086e6",
+  "plantilla": "https://iniwor.github.io/r_news/",
+  "ref": "main",
+  "total": 2,
+  "solicitadas": 3,
+  "parcial": true,
+  "generado": "2026-12-25T12:07:58.888Z",
+  "portadas": [
+    {
+      "titulo": "Ecatepec llega a 2027 con retos de inseguridad y agua",
+      "seccion": "Política",
+      "slug": "01-ecatepec-retos-inseguridad-agua-2027",
+      "archivo": "portadas/rotativo-20261225-am-060455/01-ecatepec-retos-inseguridad-agua-2027.webp",
+      "archivo_png": "portadas/rotativo-20261225-am-060455/01-ecatepec-retos-inseguridad-agua-2027.png",
+      "imagen_utilizada": "https://i0.wp.com/adnoticias.mx/wp-content/uploads/2026/12/azucena.jpg?fit=1200%2C675&amp;ssl=1",
+      "alternativa_usada": false,
+      "intentos_imagen": 1,
+      "url_directa": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261225-am-060455/01-ecatepec-retos-inseguridad-agua-2027.webp",
+      "url_webp": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261225-am-060455/01-ecatepec-retos-inseguridad-agua-2027.webp",
+      "url_png": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261225-am-060455/01-ecatepec-retos-inseguridad-agua-2027.png",
+      "url_pages": "https://iniwor.github.io/r_news/portadas/rotativo-20261225-am-060455/01-ecatepec-retos-inseguridad-agua-2027.webp",
+      "width": 1080,
+      "height": 1350,
+      "formato": "webp",
+      "calidad": 90,
+      "bytes": 102802,
+      "bytes_png": 787801,
+      "ahorro_pct": 87,
+      "objetivo_700kb": true
+    },
+    {
+      "titulo": "Gasolina Magna supera 24 pesos en varias regiones",
+      "seccion": "Economía",
+      "slug": "03-gasolina-magna-supera-24-pesos",
+      "archivo": "portadas/rotativo-20261225-am-060455/03-gasolina-magna-supera-24-pesos.webp",
+      "archivo_png": "portadas/rotativo-20261225-am-060455/03-gasolina-magna-supera-24-pesos.png",
+      "imagen_utilizada": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/3cdvcMHtTtCgeCAzOYH5b28bx5E=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/CHOPXNVBIVGDPLKBPK4PZWG7B4.jpg",
+      "alternativa_usada": false,
+      "intentos_imagen": 1,
+      "url_directa": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261225-am-060455/03-gasolina-magna-supera-24-pesos.webp",
+      "url_webp": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261225-am-060455/03-gasolina-magna-supera-24-pesos.webp",
+      "url_png": "https://raw.githubusercontent.com/iniwor/r_news/main/portadas/rotativo-20261225-am-060455/03-gasolina-magna-supera-24-pesos.png",
+      "url_pages": "https://iniwor.github.io/r_news/portadas/rotativo-20261225-am-060455/03-gasolina-magna-supera-24-pesos.webp",
+      "width": 1080,
+      "height": 1350,
+      "formato": "webp",
+      "calidad": 90,
+      "bytes": 149036,
+      "bytes_png": 807773,
+      "ahorro_pct": 82,
+      "objetivo_700kb": true
+    }
+  ],
+  "errores": [
+    {
+      "slug": "02-cabildo-naucalpan-bonificaciones-2027",
+      "titulo": "Cabildo de Naucalpan aprueba bonificaciones para predial y agua 2027",
+      "error": "No se pudo generar portada 02-cabildo-naucalpan-bonificaciones-2027: agotadas 1 URL(s) verificadas. [{\"candidata\":1,\"intento\":1,\"error\":\"Fotografía no cargada: [{\\\"ok\\\":false,\\\"error\\\":\\\"No se pudo cargar la imagen.\\\"}]\"},{\"candidata\":1,\"intento\":2,\"error\":\"Fotografía no cargada: [{\\\"ok\\\":false,\\\"error\\\":\\\"No se pudo cargar la imagen.\\\"}]\"}]"
+    }
+  ]
+}
