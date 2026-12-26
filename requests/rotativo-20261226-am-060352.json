@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "titulo": "Toluca lanza nueve licitaciones durante Nochebuena",
+      "seccion": "Municipal",
+      "imagen": "https://i0.wp.com/adnoticias.mx/wp-content/uploads/2026/12/licitaciones-toluca.jpg?fit=1200%2C675&ssl=1",
+      "slug": "01-toluca-nueve-licitaciones"
+    },
+    {
+      "titulo": "Muere Ecatl, tigre de bengala del parque Ehécatl",
+      "seccion": "Sociedad",
+      "imagen": "https://mexiquense.app/uploads/15_20261225190120_69869/HaZ_7pBXMAA8-Sj.jpeg",
+      "slug": "02-muere-ecatl-tigre-ehecatl"
+    },
+    {
+      "titulo": "Tribunal Electoral autoriza recorridos de Andy López Beltrán",
+      "seccion": "Política",
+      "imagen": "https://editorial.aristeguinoticias.com/wp-content/uploads/2026/12/andy-lopez-beltran-hijo-de-amlo.jpg",
+      "slug": "03-te-autoriza-recorridos-andy-lopez-beltran"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-26",
+    "corte": "AM",
+    "noticias": [
+      {
+        "slug": "01-toluca-nueve-licitaciones",
+        "copy": "Toluca lanza nueve licitaciones durante Nochebuena\n\nEl Ayuntamiento de Toluca publicó nueve licitaciones para adquirir bienes y contratar servicios con recursos propios. Las bases se pusieron a la venta durante cuatro días, incluido el 25 de diciembre, y el registro de proveedores quedó concentrado para el lunes 28.\n\nEl calendario de los procedimientos fue difundido durante el periodo vacacional de fin de año, con participación abierta a proveedores interesados.\n\n#Toluca",
+        "fuente": "https://adnoticias.mx/toluca-nueve-licitaciones-publicas-navidad-diciembre-2026/",
+        "tipo": "Toluca"
+      },
+      {
+        "slug": "02-muere-ecatl-tigre-ehecatl",
+        "copy": "Muere Ecatl, tigre de bengala del parque Ehécatl\n\nEl tigre de bengala Ecatl murió en el Parque Ecológico Ehécatl de Ecatepec, informó el Sistema Mexiquense. El ejemplar formaba parte de la fauna bajo resguardo del espacio ecológico municipal.\n\nLa noticia fue comunicada el 25 de diciembre; autoridades y personal del parque no han detallado públicamente en el reporte consultado la causa del fallecimiento.\n\n#Ecatepec",
+        "fuente": "https://mexiquensedigital.com/noticias/muere-el-tigre-de-bengala-ecatl-del-parque-ecologico-ehecatl-de-ecatepec/15_20261225190120_69869",
+        "tipo": "Ecatepec"
+      },
+      {
+        "slug": "03-te-autoriza-recorridos-andy-lopez-beltran",
+        "copy": "Tribunal Electoral autoriza recorridos de Andy López Beltrán\n\nEl Tribunal Electoral avaló los recorridos políticos de Andy López Beltrán por 170 secciones electorales del distrito federal seis, de acuerdo con la resolución difundida el 25 de diciembre.\n\nLa demarcación comprende Tacotalpa, Teapa, Jalapa y parte de Centro, en Tabasco. El fallo permite continuar con esas actividades bajo las reglas electorales aplicables.\n\n#Mexico",
+        "fuente": "https://aristeguinoticias.com/2512/mexico/tribunal-electoral-da-luz-verde-a-recorridos-de-andy-lopez-beltran/",
+        "tipo": "Nacional"
+      }
+    ]
+  }
+}
