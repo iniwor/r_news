@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "titulo": "Familiares bloquean caseta de Ecatepec para exigir búsqueda",
+      "seccion": "Movilidad",
+      "imagen": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/TAAX-iGR1geX1j5qNRo4KZbwg7w=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/V3YQXRSTPNFZ3GL5FW3M7T3YMY.jpeg",
+      "slug": "01-bloqueo-caseta-ecatepec"
+    },
+    {
+      "titulo": "Galerías Toluca reabre tras choque entre tren y pipa",
+      "seccion": "Movilidad",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/galerias-toluca-reabre-accidente-tollocan-acceso-1024x577.jpg",
+      "slug": "02-galerias-toluca-reabre"
+    },
+    {
+      "titulo": "Fuga deja sin agua a 41 colonias de Tlalnepantla",
+      "seccion": "Sociedad",
+      "imagen": "https://i0.wp.com/adnoticias.mx/wp-content/uploads/2026/09/agua-escasa-hogares.jpg?fit=1200%2C675&ssl=1",
+      "slug": "03-fuga-agua-tlalnepantla"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-29",
+    "corte": "PM",
+    "noticias": [
+      {
+        "slug": "01-bloqueo-caseta-ecatepec",
+        "copy": "Familiares bloquean caseta de Ecatepec para exigir búsqueda\n\nFamiliares de un joven desaparecido bloquearon este martes la caseta de San Cristóbal, en la autopista México-Pachuca, para exigir información sobre la búsqueda. La protesta provocó largas filas en la vialidad y la Célula de Búsqueda de Personas Desaparecidas de Ecatepec participa en las investigaciones. #Ecatepec",
+        "fuente": "https://www.elfinanciero.com.mx/estados/2026/12/29/caos-en-la-mexico-pachuca-familiares-de-joven-desaparecido-bloquean-caseta-de-ecatepec/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-galerias-toluca-reabre",
+        "copy": "Galerías Toluca reabre tras choque entre tren y pipa\n\nGalerías Toluca reabrió este martes luego del choque entre un tren y una pipa ocurrido en Paseo Tollocan. El accidente provocó el cierre del centro comercial, la evacuación de unas 200 personas y congestionamiento en la zona; la plaza difundió indicaciones sobre los accesos para sus visitantes. #Toluca",
+        "fuente": "https://seunonoticias.mx/2026/12/29/galerias-toluca-reabre-tras-choque-de-tren-y-pipa-en-tollocan-por-donde-entrar/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "03-fuga-agua-tlalnepantla",
+        "copy": "Fuga deja sin agua a 41 colonias de Tlalnepantla\n\nUna fuga obligó a suspender desde el lunes la operación de una batería de pozos que abastece a 41 colonias de Tlalnepantla. El organismo municipal no ha precisado cuándo se normalizará el suministro. #Tlalnepantla",
+        "fuente": "https://adnoticias.mx/tlalnepantla-fin-ano-sin-agua-41-colonias/",
+        "tipo": "municipal"
+      }
+    ]
+  }
+}
