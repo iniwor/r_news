@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "titulo": "Rescatan lechuza lesionada en Cuautitlán Izcalli",
+      "seccion": "Sociedad",
+      "imagen": "https://edomex.quadratin.com.mx/www/wp-content/uploads/2026/12/Rescatan-lechuza-atrapada-dentro-de-un-vehiculo-en-Izcalli3-e1798502044908.jpeg",
+      "slug": "01-rescatan-lechuza-cuautitlan-izcalli"
+    },
+    {
+      "titulo": "Choque de camiones bloqueó dos carriles en Ecatepec",
+      "seccion": "Movilidad",
+      "imagen": "https://edomex.quadratin.com.mx/www/wp-content/uploads/2026/12/Provoca-choque-de-camiones-caos-vial-en-la-Lecheria-Texcoco.jpeg",
+      "slug": "02-choque-camiones-bloqueo-ecatepec"
+    },
+    {
+      "titulo": "SRE mantiene seguimiento a mexicanos en Cuba tras ataque",
+      "seccion": "Política",
+      "imagen": "https://www.elfinanciero.com.mx/resizer/v2/KEETAMLMNVFSTJO5AUZPAU5JOI.jpg?smart=true&auth=d844b1c451f031d02beec71453ac8b1589c1cba8548a23db6747395e8cba5eb0&width=1200&height=630",
+      "slug": "03-sre-seguimiento-mexicanos-cuba"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-29",
+    "corte": "AM",
+    "noticias": [
+      {
+        "slug": "01-rescatan-lechuza-cuautitlan-izcalli",
+        "copy": "Rescatan lechuza lesionada en Cuautitlán Izcalli\n\nPersonal de Protección Civil y Bomberos rescató una lechuza de campanario localizada dentro de un vehículo en Cuautitlán Izcalli la noche del lunes. El ejemplar fue trasladado a la Unidad de Control y Bienestar Animal para valoración; presentó posibles lesiones en un ala y la pata derecha. El ayuntamiento informó que Profepa dará seguimiento a su protección. #CuautitlanIzcalli",
+        "fuente": "https://edomex.quadratin.com.mx/rescatan-lechuza-atrapada-dentro-de-un-vehiculo-en-cuautitlan-izcalli/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-choque-camiones-bloqueo-ecatepec",
+        "copy": "Choque de camiones bloqueó dos carriles en Ecatepec\n\nDos vehículos de carga chocaron la noche del lunes en la carretera federal Lechería-Texcoco, a la altura de la termoeléctrica, en los límites de Ecatepec y Acolman. Un torton y una camioneta de tres y media toneladas quedaron sobre dos carriles, lo que provocó congestionamiento hacia Texcoco. Los primeros reportes no registraron personas lesionadas y aún no se determinaban las causas. #Ecatepec",
+        "fuente": "https://edomex.quadratin.com.mx/provoca-choque-de-camiones-caos-vial-en-la-lecheria-texcoco/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "03-sre-seguimiento-mexicanos-cuba",
+        "copy": "SRE mantiene seguimiento a mexicanos en Cuba tras ataque\n\nLa Secretaría de Relaciones Exteriores mantiene seguimiento consular a los mil 592 mexicanos registrados en Cuba después del ataque militar de Estados Unidos. La dependencia recomendó evitar desplazamientos y permanecer atentos a sus canales oficiales, mientras continúa la atención a quienes requieran asistencia. #Mexico",
+        "fuente": "https://www.elfinanciero.com.mx/nacional/2026/12/28/ataque-de-eu-a-cuba-que-pasara-con-los-mil-592-mexicanos-que-estan-en-la-isla-y-que-recomienda-la-sre/",
+        "tipo": "nacional"
+      }
+    ]
+  }
+}
