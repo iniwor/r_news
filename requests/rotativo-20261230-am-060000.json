@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "titulo": "Mando Unificado reporta baja de homicidios en Naucalpan y otros municipios",
+      "seccion": "Seguridad",
+      "imagen": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/80VoCLg4WORz2YtN3T45wmX3YCE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/Z4OFPMIZ4ZDRFG4F5AYJVLPXSU.jpeg",
+      "slug": "01-baja-homicidios-naucalpan"
+    },
+    {
+      "titulo": "Ecatepec solicita nueva estación para la Línea 4 del Mexibús",
+      "seccion": "Movilidad",
+      "imagen": "https://mexiquense.app/uploads/21_20261229223845_79442/1000319304.jpg",
+      "slug": "02-nueva-estacion-mexibus-ecatepec"
+    },
+    {
+      "titulo": "SRE pide localizar y facilitar retorno de mexicanos reclutados para guerra",
+      "seccion": "Política",
+      "imagen": "https://editorial.aristeguinoticias.com/wp-content/uploads/2026/12/conflicto-guerra-rusia-ucrania-rts-2412226.jpg",
+      "slug": "03-sre-retorno-mexicanos-guerra"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-30",
+    "corte": "AM",
+    "noticias": [
+      {
+        "slug": "01-baja-homicidios-naucalpan",
+        "copy": "Mando Unificado reporta baja de homicidios en Naucalpan y otros municipios\n\nEl Mando Unificado de la Zona Oriente reportó una reducción de 34% en homicidios dolosos en 15 municipios del Estado de México. La estrategia incluye a Naucalpan, Cuautitlán Izcalli, Ecatepec, Nezahualcóyotl, Tlalnepantla y Tultitlán, entre otros municipios. #Naucalpan",
+        "fuente": "https://www.elfinanciero.com.mx/edomex/2026/12/29/reduce-gobierno-del-edomex-34-homicidios-dolosos-en-15-municipios-con-mando-unificado-oriente/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-nueva-estacion-mexibus-ecatepec",
+        "copy": "Ecatepec solicita nueva estación para la Línea 4 del Mexibús\n\nAutoridades municipales de Ecatepec solicitaron al Gobierno del Estado de México la construcción de una nueva estación de la Línea 4 del Mexibús. La petición fue reportada este martes, sin que se informara una respuesta estatal o un calendario para la obra. #Ecatepec",
+        "fuente": "https://mexiquensedigital.com/noticias/solicita-ecatepec-nueva-estacion-del-mexibus/21_20261229223845_79442",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "03-sre-retorno-mexicanos-guerra",
+        "copy": "SRE pide localizar y facilitar retorno de mexicanos reclutados para guerra\n\nLa Secretaría de Relaciones Exteriores pidió a Rusia y Ucrania colaborar para localizar, proteger y facilitar el retorno de personas mexicanas reclutadas para la guerra. La dependencia aclaró que la existencia de un contrato militar, por sí sola, no permite determinar si hubo engaño, coacción o consentimiento. #Mexico",
+        "fuente": "https://aristeguinoticias.com/3012/mexico/sre-pide-a-rusia-y-ucrania-colaborar-en-localizacion-y-retorno-de-mexicanos-reclutados-para-la-guerra/",
+        "tipo": "nacional"
+      }
+    ]
+  }
+}
