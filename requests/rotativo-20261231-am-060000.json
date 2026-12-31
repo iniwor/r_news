@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "titulo": "Localizan en Tlalnepantla a joven buscada desde 2024",
+      "seccion": "Seguridad",
+      "imagen": "https://seunonoticias.mx/wp-content/uploads/2026/12/localizan-joven-desaparecida-timilpan-tlalnepantla-2024-1024x577.jpg",
+      "slug": "01-localizan-joven-tlalnepantla"
+    },
+    {
+      "titulo": "Ecatepec solicita nueva estación para la Línea 4 del Mexibús",
+      "seccion": "Movilidad",
+      "imagen": "https://mexiquense.app/uploads/21_20261229223845_79442/1000319304.jpg",
+      "slug": "02-nueva-estacion-mexibus-ecatepec"
+    },
+    {
+      "titulo": "Aeroméxico habilita vuelo especial para mexicanos en Cuba",
+      "seccion": "Política",
+      "imagen": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/bZ6Lip9--MVH60jmA2lXlR-lS0M=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/OYP37YKBB5AHXJERYWACGJOOEI.jpg",
+      "slug": "03-vuelo-especial-mexicanos-cuba"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-31",
+    "corte": "AM",
+    "noticias": [
+      {
+        "slug": "01-localizan-joven-tlalnepantla",
+        "copy": "Localizan en Tlalnepantla a joven buscada desde 2024\n\nPolicías municipales localizaron en Tlalnepantla a una joven que contaba con una ficha de búsqueda activa desde agosto de 2024. La mujer pidió ayuda tras un presunto atropellamiento y las autoridades confirmaron su identidad antes de entregarla a su familia.\n\n#Tlalnepantla",
+        "fuente": "https://seunonoticias.mx/2026/12/30/localizan-con-vida-en-tlalnepantla-a-joven-buscada-desde-2024-tras-ser-atropellada/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-nueva-estacion-mexibus-ecatepec",
+        "copy": "Ecatepec solicita nueva estación para la Línea 4 del Mexibús\n\nAutoridades municipales de Ecatepec solicitaron al Gobierno del Estado de México la construcción de una nueva estación de la Línea 4 del Mexibús. La petición fue reportada durante la ventana del corte, sin que se informara una respuesta estatal o un calendario para la obra.\n\n#Ecatepec",
+        "fuente": "https://mexiquensedigital.com/noticias/solicita-ecatepec-nueva-estacion-del-mexibus/21_20261229223845_79442",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "03-vuelo-especial-mexicanos-cuba",
+        "copy": "Aeroméxico habilita vuelo especial para mexicanos en Cuba\n\nAeroméxico habilitó un vuelo especial desde Cuba para apoyar el regreso de connacionales afectados por cancelaciones de vuelos. La Secretaría de Relaciones Exteriores mantiene asistencia consular para orientar a las personas mexicanas y atender sus necesidades durante la contingencia.\n\n#Mexico",
+        "fuente": "https://www.elfinanciero.com.mx/nacional/2026/12/30/mexicanos-en-cuba-aeromexico-habilita-vuelo-especial-para-regreso-de-connacionales-sre-mantiene-asistencia/",
+        "tipo": "nacional"
+      }
+    ]
+  }
+}
