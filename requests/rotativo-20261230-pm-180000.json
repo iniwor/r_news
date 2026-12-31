@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "titulo": "Poder Judicial del Edomex regula uso de inteligencia artificial",
+      "seccion": "Justicia",
+      "imagen": "https://mexiquense.app/uploads/15_20261230175214_53032/Mario_Vallejo___27_.png",
+      "slug": "01-poder-judicial-edomex-regula-ia"
+    },
+    {
+      "titulo": "Localizan en Tlalnepantla a joven desaparecida desde 2024",
+      "seccion": "Seguridad",
+      "imagen": "https://edomex.quadratin.com.mx/www/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-10.57.18-AM-1-1160x700.jpeg",
+      "slug": "02-localizan-joven-desaparecida-tlalnepantla"
+    },
+    {
+      "titulo": "Autopista Siervo de la Nación acumula reclamos en Ecatepec",
+      "seccion": "Movilidad",
+      "imagen": "https://edomex.quadratin.com.mx/www/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-9.30.12-AM-1160x700.jpeg",
+      "slug": "03-autopista-siervo-nacion-reclamos-ecatepec"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-30",
+    "corte": "PM",
+    "noticias": [
+      {
+        "slug": "01-poder-judicial-edomex-regula-ia",
+        "copy": "Poder Judicial del Edomex regula uso de inteligencia artificial\n\nEl Poder Judicial del Estado de México estableció nuevos lineamientos para regular el uso de herramientas de inteligencia artificial en la impartición de justicia. La medida fue informada este miércoles en Toluca y busca ordenar su utilización dentro de los procesos institucionales.\n\nLos lineamientos fijan criterios para que la tecnología se use bajo supervisión y con responsabilidad, sin sustituir las funciones de jueces ni las garantías del debido proceso. El objetivo es mantener control sobre los sistemas empleados por el personal judicial.\n\n#Toluca",
+        "fuente": "https://mexiquensedigital.com/noticias/poder-judicial-edomex-regula-uso-de-la-ia-en-imparticion-de-justicia/15_20261230175214_53032",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-localizan-joven-desaparecida-tlalnepantla",
+        "copy": "Localizan en Tlalnepantla a joven desaparecida desde 2024\n\nPolicías municipales localizaron en Tlalnepantla a una joven de 22 años que contaba con una ficha de búsqueda activa desde agosto de 2024. La mujer pidió ayuda tras un presunto atropellamiento en la avenida Mario Colín, a la altura de Ferrovalle.\n\nParamédicos descartaron lesiones graves y la unidad municipal de Búsqueda confirmó su identidad mediante la plataforma Odisea. Después, las autoridades contactaron a su madre y la joven fue entregada a su familia y a policías de Timilpan.\n\n#Tlalnepantla",
+        "fuente": "https://edomex.quadratin.com.mx/localizan-en-tlalnepantla-a-joven-desaparecida-desde-2024/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "03-autopista-siervo-nacion-reclamos-ecatepec",
+        "copy": "Autopista Siervo de la Nación acumula reclamos en Ecatepec\n\nLa Autopista Urbana Siervo de la Nación mantiene reclamos ciudadanos por daños patrimoniales, deficiencias de mantenimiento y afectaciones a usuarios en Ecatepec. Habitantes también han señalado indemnizaciones pendientes y problemas en viviendas y espacios comunitarios desde la construcción de la obra.\n\nAutomovilistas reportan baches, tramos sin iluminación, señalización deteriorada y fallas en lectores electrónicos. Además, alrededor de dos kilómetros permanecen cerrados hacia Periférico Oriente tras daños registrados meses atrás, mientras sigue pendiente un calendario definitivo de rehabilitación.\n\n#Ecatepec",
+        "fuente": "https://edomex.quadratin.com.mx/acumula-mota-engil-una-decada-de-reclamos-por-la-siervo-de-la-nacion/",
+        "tipo": "municipal"
+      }
+    ]
+  }
+}
