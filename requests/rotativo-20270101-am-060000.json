@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "titulo": "Explota tanque de gas e incendia vivienda en Tlalnepantla",
+      "seccion": "Seguridad",
+      "imagen": "https://i0.wp.com/reporterosenmovimiento.com/wp-content/uploads/2026/12/IMG-20261231-WA0185.jpg?fit=900%2C1600&ssl=1",
+      "slug": "01-explota-tanque-gas-tlalnepantla"
+    },
+    {
+      "titulo": "Ecatepec remite 19 motocicletas durante operativo",
+      "seccion": "Seguridad",
+      "imagen": "https://edomex.quadratin.com.mx/www/wp-content/uploads/2026/12/Remiten-19-motocicletas-al-corralon-durante-operativo-en-Ecatepec2-1160x700.jpeg",
+      "slug": "02-ecatepec-remite-19-motocicletas"
+    },
+    {
+      "titulo": "Nuevo Servicio Universal de Salud inicia en México",
+      "seccion": "Salud",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/VJJWBFDATRE4LA6BMBWUK76B5Y.jpg?auth=0c4fb332b3a74052dda36c55fcfa0093c8d5b195dd5a3d4c328071e2fd112ed4&width=414",
+      "slug": "03-servicio-universal-salud-mexico"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2027-01-01",
+    "corte": "AM",
+    "noticias": [
+      {
+        "slug": "01-explota-tanque-gas-tlalnepantla",
+        "copy": "Explota tanque de gas e incendia vivienda en Tlalnepantla\n\nLa explosión de un tanque de gas provocó un incendio en una vivienda de la colonia Ampliación Gustavo Baz Prada, en Tlalnepantla. El inmueble se ubica en la esquina de las calles Tenayuca y Calacoaya, donde se realizaban labores de preparación de alimentos.\n\nElementos de Protección Civil, Bomberos y Gestión Integral de Riesgos controlaron el siniestro. No se reportaron personas lesionadas y la Comisaría municipal mantuvo apoyo en la zona.\n\n#Tlalnepantla",
+        "fuente": "https://reporterosenmovimiento.com/2026/12/31/explota-tanque-de-gas-en-tlalnepantla-y-provoca-incendio/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-ecatepec-remite-19-motocicletas",
+        "copy": "Ecatepec remite 19 motocicletas durante operativo\n\nDiecinueve motocicletas fueron remitidas al depósito vehicular y un establecimiento de venta de bebidas alcohólicas fue suspendido durante los operativos Horda y Moto Segura en Ecatepec.\n\nLas acciones se realizaron en Ciudad Azteca, Rinconada de Aragón y Plaza Aragón, con participación de autoridades municipales, estatales, Marina y Guardia Nacional. Las motocicletas presentaban irregularidades documentales o falta de equipo de seguridad.\n\n#Ecatepec",
+        "fuente": "https://edomex.quadratin.com.mx/remiten-19-motocicletas-al-corralon-durante-operativo-en-ecatepec/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "03-servicio-universal-salud-mexico",
+        "copy": "Nuevo Servicio Universal de Salud inicia en México\n\nEl Gobierno mexicano puso en marcha el 1 de enero la primera fase del Servicio Universal de Salud, que integra la atención del IMSS, ISSSTE e IMSS-Bienestar en 24 estados, incluido el Estado de México.\n\nLa primera etapa contempla atención obligatoria de urgencias, continuidad de tratamientos de largo plazo y vacunación universal. El modelo también prevé un expediente clínico único y consultorios de atención universal a partir del 4 de enero.\n\n#Mexico",
+        "fuente": "https://elpais.com/mexico/2026-12-31/asi-funcionara-el-nuevo-servicio-universal-de-salud-que-operara-a-partir-del-1-de-enero-en-mexico.html",
+        "tipo": "nacional"
+      }
+    ]
+  }
+}
