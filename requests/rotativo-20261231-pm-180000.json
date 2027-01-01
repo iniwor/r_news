@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "titulo": "PVEM propone ley contra la inseguridad alimentaria en Edomex",
+      "seccion": "Política",
+      "imagen": "https://i0.wp.com/mvrnoticias.com.mx/wp-content/uploads/2026/12/img_7253.jpg?fit=828%2C683&#038;ssl=1",
+      "slug": "01-ley-inseguridad-alimentaria-edomex"
+    },
+    {
+      "titulo": "Morena confirma otros 19 coordinadores municipales en Edomex",
+      "seccion": "Política",
+      "imagen": "https://i0.wp.com/adnoticias.mx/wp-content/uploads/2026/12/morena-coordinadores.jpg?fit=1200%2C675&amp;ssl=1",
+      "slug": "02-morena-coordinadores-municipales-edomex"
+    },
+    {
+      "titulo": "Policías frustran robo de tráiler en Ecatepec",
+      "seccion": "Seguridad",
+      "imagen": "https://edomex.quadratin.com.mx/www/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-31-at-1.19.34-PM-1-1160x700.jpeg",
+      "slug": "03-frustran-robo-trailer-ecatepec"
+    }
+  ],
+  "entrega": {
+    "version": 1,
+    "modo": "automatico",
+    "fecha": "2026-12-31",
+    "corte": "PM",
+    "noticias": [
+      {
+        "slug": "01-ley-inseguridad-alimentaria-edomex",
+        "copy": "PVEM propone ley contra la inseguridad alimentaria en Edomex\n\nPepe Couttolenc propuso una ley para combatir la inseguridad alimentaria en el Estado de México. La iniciativa contempla comedores sociales, apoyo a pequeños productores y reservas estratégicas de alimentos.\n\nLa propuesta fue presentada este jueves en Toluca y plantea medidas de apoyo y coordinación pública para atender el acceso irregular a alimentos.\n\n#Toluca",
+        "fuente": "https://mvrnoticias.com.mx/2026/12/31/pepe-couttolenc-propone-ley-para-combatir-la-inseguridad-alimentaria-en-el-estado-de-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=pepe-couttolenc-propone-ley-para-combatir-la-inseguridad-alimentaria-en-el-estado-de-mexico",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "02-morena-coordinadores-municipales-edomex",
+        "copy": "Morena confirma otros 19 coordinadores municipales en Edomex\n\nMorena confirmó este jueves otros 19 coordinadores municipales en el Estado de México, pero mantuvo pendiente la definición de Toluca y Nezahualcóyotl. Con los nuevos nombramientos, el partido suma 24 coordinaciones confirmadas y aún debe resolver 101 demarcaciones.\n\n#Toluca",
+        "fuente": "https://adnoticias.mx/confirma-morena-otros-19-coordinadores-municipales-en-edomex/",
+        "tipo": "municipal"
+      },
+      {
+        "slug": "03-frustran-robo-trailer-ecatepec",
+        "copy": "Policías frustran robo de tráiler en Ecatepec\n\nPolicías municipales de Ecatepec frustraron el robo de un tráiler con electrodomésticos cuando circulaba por el puente de Prolongación Primero de Mayo, en Los Héroes Primera Sección. Dos sujetos intentaron despojar al conductor y huyeron al notar la presencia de los uniformados.\n\nEl operador resultó ileso y recibió acompañamiento policial; no se reportaron detenidos. En una segunda intervención, policías municipales recuperaron otro tractocamión en la carretera Lechería-Texcoco.\n\n#Ecatepec",
+        "fuente": "https://edomex.quadratin.com.mx/frustran-robo-de-trailer-cargado-con-electrodomesticos-en-ecatepec/",
+        "tipo": "municipal"
+      }
+    ]
+  }
+}
