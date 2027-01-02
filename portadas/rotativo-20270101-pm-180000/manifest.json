@@ -1,13 +1,13 @@
 {
   "ok": true,
   "solicitud": "rotativo-20270101-pm-180000",
-  "request_sha256": "9f8cfc8f4e207a61872357f7dd456611f41f75fc256e527e79927bdb1dea8792",
+  "request_sha256": "a2b9e57bcad0320ba799d6d6aa131ff53fc29eb1ed7874280290d6a4c14fca1f",
   "plantilla": "https://iniwor.github.io/r_news/",
   "ref": "main",
   "total": 3,
   "solicitadas": 3,
   "parcial": false,
-  "generado": "2027-01-02T00:04:25.986Z",
+  "generado": "2027-01-02T00:08:17.760Z",
   "portadas": [
     {
       "titulo": "Cuautitlán Izcalli ofrece descuentos en predial y agua",
